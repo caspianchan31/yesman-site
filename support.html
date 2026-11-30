@@ -2,19 +2,26 @@
 <html lang="zh-Hans" data-active-lang="zh-Hans">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yesman 技术支持 / Support</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f9">
+  <title>Yesman: Setup Guide &amp; Support</title>
   <meta name="description" content="Setup guide for built-in High-Performance Screen Sharing, frequently asked questions, and downloads for Yesman.">
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="nav-wrap">
-    <div class="container nav">
+  <a class="skip-link" href="#main">
+    <span data-lang="en">Skip to content</span>
+    <span data-lang="zh-Hans">跳至正文</span>
+    <span data-lang="zh-Hant">跳至正文</span>
+  </a>
+
+  <header class="site-nav">
+    <div class="wrap nav-row">
       <a class="brand" href="./">
-        <img src="assets/icon-192.png" alt="Yesman">
-        <span>Yesman</span>
+        <img src="assets/icon-192.png" alt="Yesman app icon" width="30" height="30">
+        <span translate="no">Yesman</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="./">
@@ -39,203 +46,277 @@
           <button class="lang-btn" type="button" data-set-lang="zh-Hans">简</button>
           <button class="lang-btn" type="button" data-set-lang="zh-Hant">繁</button>
         </div>
+        <a class="btn btn-primary btn-nav" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+          <span data-lang="en">App Store</span>
+          <span data-lang="zh-Hans">下载 App</span>
+          <span data-lang="zh-Hant">下載 App</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <section class="page-hero">
-    <div class="container-narrow">
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <a class="drawer-link" href="./">
+      <span data-lang="en">Home</span>
+      <span data-lang="zh-Hans">首页</span>
+      <span data-lang="zh-Hant">首頁</span>
+    </a>
+    <a class="drawer-link" href="support.html" aria-current="page">
+      <span data-lang="en">Support &amp; FAQ</span>
+      <span data-lang="zh-Hans">技术支持与常见问题</span>
+      <span data-lang="zh-Hant">技術支援與常見問題</span>
+    </a>
+    <a class="drawer-link" href="privacy.html">
+      <span data-lang="en">Privacy Policy</span>
+      <span data-lang="zh-Hans">隐私政策</span>
+      <span data-lang="zh-Hant">隱私政策</span>
+    </a>
+    <div class="drawer-foot">
+      <a class="btn btn-primary" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+        <span data-lang="en">Download on the App Store</span>
+        <span data-lang="zh-Hans">在 App Store 下载</span>
+        <span data-lang="zh-Hant">在 App Store 下載</span>
+      </a>
+    </div>
+  </div>
+
+  <section class="page-head">
+    <div class="wrap-narrow">
       <h1>
         <span data-lang="en">Setup Guide &amp; Support</span>
         <span data-lang="zh-Hans">开启指南与技术支持</span>
         <span data-lang="zh-Hant">開啟指南與技術支援</span>
       </h1>
       <p>
-        <span data-lang="en">Enable built-in Screen Sharing in 30 seconds — no computer-side companion app required — or browse frequently asked questions below.</span>
-        <span data-lang="zh-Hans">30 秒开启系统自带「屏幕共享」即可直连，无需在电脑端安装软件；以下同时提供常见问题检索与历史版本下载。</span>
-        <span data-lang="zh-Hant">30 秒開啟系統內建「螢幕共享」即可直連，無需在電腦端安裝軟體；以下同時提供常見問題搜尋與歷史版本下載。</span>
+        <span data-lang="en">Switch on built-in Screen Sharing in 30 seconds with no computer-side companion app required, or browse answers and archived downloads below.</span>
+        <span data-lang="zh-Hans">30 秒开启系统自带「屏幕共享」即可直连，无需在电脑端安装软件；以下提供常见问题检索与历史兼容版下载。</span>
+        <span data-lang="zh-Hant">30 秒開啟系統內建「螢幕共享」即可直連，無需在電腦端安裝軟體；以下提供常見問題搜尋與歷史相容版下載。</span>
       </p>
     </div>
   </section>
 
-  <main class="container-narrow" style="padding-bottom: 48px;">
-    <section class="prose-card" id="setup">
-      <h2>
-        <span data-lang="en">30-Second Setup (Native Screen Sharing — Recommended)</span>
-        <span data-lang="zh-Hans">30 秒开启系统级原生直连（推荐 · 免装电脑端）</span>
-        <span data-lang="zh-Hant">30 秒開啟系統級原生直連（推薦 · 免裝電腦端）</span>
-      </h2>
-      <p>
-        <span data-lang="en"><strong>1. Enable Screen Sharing on your computer:</strong> Open <em>System Settings → General → Sharing</em> and turn on <strong>Screen Sharing</strong>. Tap the info button (ⓘ) and confirm your account is allowed to connect. If <em>Remote Management</em> is enabled, turn it off first so Screen Sharing can be turned on.</span>
-        <span data-lang="zh-Hans"><strong>1. 在电脑上打开「屏幕共享」：</strong>打开「系统设置 → 通用 → 共享」，开启<strong>「屏幕共享」</strong>，点击右侧 ⓘ 确认已允许当前账户访问。如果之前开启了「远程管理」，需先关闭远程管理再开启屏幕共享。</span>
-        <span data-lang="zh-Hant"><strong>1. 在電腦上開啟「螢幕共享」：</strong>開啟「系統設定 → 一般 → 共享」，開啟<strong>「螢幕共享」</strong>，點擊右側 ⓘ 確認已允許目前帳號存取。若先前開啟了「遠端管理」，需先關閉遠端管理再開啟螢幕共享。</span>
-      </p>
-      <p>
-        <span data-lang="en"><strong>2. Connect on local Wi-Fi or your private network:</strong> Open Yesman on your mobile device. Computers on the same Wi-Fi are discovered automatically; for remote access outside your LAN, enter your computer's private network address.</span>
-        <span data-lang="zh-Hans"><strong>2. 局域网自动发现或私有网络直连：</strong>打开手机或平板上的 Yesman，同一局域网下的电脑会自动出现；出门在外时，输入你的私有网络主机地址即可端到端直连。</span>
-        <span data-lang="zh-Hant"><strong>2. 區域網路自動探索或私有網路直連：</strong>開啟手機或平板上的 Yesman，同一區域網路下的電腦會自動出現；出門在外時，輸入你的私有網路主機位址即可端對端直連。</span>
-      </p>
-      <p>
-        <span data-lang="en"><strong>3. Sign in with your computer account:</strong> Enter your computer login username and password (saved strictly in your device's local encrypted Keychain). High-Performance mode, Retina virtual display, and system audio activate automatically on Apple Silicon computers.</span>
-        <span data-lang="zh-Hans"><strong>3. 登录系统账户：</strong>输入电脑登录用户名与密码（凭据仅加密存于手机系统钥匙串），Apple Silicon 电脑将自动启用原生高性能模式、Retina 虚拟显示器与系统声音。</span>
-        <span data-lang="zh-Hant"><strong>3. 登入系統帳號：</strong>輸入電腦登入使用者名稱與密碼（憑證僅加密存於手機系統鑰匙圈），Apple Silicon 電腦將自動啟用原生高效能模式、Retina 虛擬顯示器與系統聲音。</span>
-      </p>
-    </section>
+  <main id="main" class="subpage-body">
+    <div class="wrap-narrow">
+      <section class="doc-section" id="setup">
+        <h2>
+          <span data-lang="en">30-Second Native Screen Sharing Setup</span>
+          <span data-lang="zh-Hans">30 秒开启系统级原生直连（推荐 · 免装电脑端）</span>
+          <span data-lang="zh-Hant">30 秒開啟系統級原生直連（推薦 · 免裝電腦端）</span>
+        </h2>
 
-    <section style="margin-top: 32px;">
-      <h2 style="font-size: 24px; letter-spacing: -0.02em; margin: 0 0 14px;">
-        <span data-lang="en">Frequently Asked Questions</span>
-        <span data-lang="zh-Hans">常见问题</span>
-        <span data-lang="zh-Hant">常見問題</span>
-      </h2>
-      <input
-        id="faq-search"
-        class="faq-search"
-        type="search"
-        placeholder="搜索问题，如：屏幕共享、连不上、虚拟屏、半透明键盘、中文、声音…"
-        data-placeholder-en="Search FAQ (e.g. Screen Sharing, connection, virtual display, keyboard, audio)…"
-        data-placeholder-zh-Hans="搜索问题，如：屏幕共享、连不上、虚拟屏、半透明键盘、中文、声音…"
-        data-placeholder-zh-Hant="搜尋問題，如：螢幕共享、連不上、虛擬螢幕、半透明鍵盤、中文、聲音…"
-      >
+        <ol class="guide-list">
+          <li>
+            <span class="guide-step-num tabular">Step 01</span>
+            <p>
+              <span data-lang="en"><strong>Turn on Screen Sharing on your computer:</strong> Open <em>System Settings › General › Sharing</em> and switch on <strong>Screen Sharing</strong>. Click the info icon (ⓘ) and confirm your account is allowed. If <em>Remote Management</em> is active, turn it off first so Screen Sharing can be turned on.</span>
+              <span data-lang="zh-Hans"><strong>在电脑上打开「屏幕共享」：</strong>打开「系统设置 › 通用 › 共享」，开启<strong>「屏幕共享」</strong>，点击右侧 ⓘ 确认已允许当前账户访问。如果之前开启了「远程管理」，请先关闭远程管理再开启屏幕共享。</span>
+              <span data-lang="zh-Hant"><strong>在電腦上開啟「螢幕共享」：</strong>開啟「系統設定 › 一般 › 共享」，開啟<strong>「螢幕共享」</strong>，點擊右側 ⓘ 確認已允許目前帳號存取。若先前開啟了「遠端管理」，請先關閉遠端管理再開啟螢幕共享。</span>
+            </p>
+          </li>
+          <li>
+            <span class="guide-step-num tabular">Step 02</span>
+            <p>
+              <span data-lang="en"><strong>Connect over local Wi-Fi or your private network:</strong> Open <span translate="no">Yesman</span> on your mobile device. Computers on the same Wi-Fi appear automatically; when outside your local network, enter your computer's private network address.</span>
+              <span data-lang="zh-Hans"><strong>局域网自动发现或私有网络直连：</strong>打开手机或平板上的 <span translate="no">Yesman</span>，同一局域网下的电脑会自动出现；出门在外时，输入你私有网络中的主机地址即可端到端直连。</span>
+              <span data-lang="zh-Hant"><strong>區域網路自動探索或私有網路直連：</strong>開啟手機或平板上的 <span translate="no">Yesman</span>，同一區域網路下的電腦會自動出現；出門在外時，輸入你私有網路中的主機位址即可端對端直連。</span>
+            </p>
+          </li>
+          <li>
+            <span class="guide-step-num tabular">Step 03</span>
+            <p>
+              <span data-lang="en"><strong>Sign in with your computer account:</strong> Enter your computer username and password (saved strictly inside your device's encrypted system Keychain). High-Performance video, Retina virtual display, and stereo system audio activate automatically on Apple Silicon computers.</span>
+              <span data-lang="zh-Hans"><strong>登录系统账户：</strong>输入电脑登录用户名与密码（凭据仅加密存于手机系统钥匙串），Apple Silicon 电脑将自动启用原生高性能模式、Retina 虚拟显示器与系统声音。</span>
+              <span data-lang="zh-Hant"><strong>登入系統帳號：</strong>輸入電腦登入使用者名稱與密碼（憑證僅加密存於手機系統鑰匙圈），Apple Silicon 電腦將自動啟用原生高效能模式、Retina 虛擬顯示器與系統聲音。</span>
+            </p>
+          </li>
+        </ol>
+      </section>
 
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary>
-            <span data-lang="en">Can't discover or connect to my computer?</span>
-            <span data-lang="zh-Hans">搜不到或连不上电脑怎么办？</span>
-            <span data-lang="zh-Hant">找不到或連不上電腦怎麼辦？</span>
-          </summary>
-          <div class="faq-body">
-            <span data-lang="en">Make sure <strong>Screen Sharing</strong> is enabled in System Settings → General → Sharing, both devices are on the same local Wi-Fi or private network, and Yesman has Local Network permission enabled in your phone's Settings › Privacy &amp; Security › Local Network.</span>
-            <span data-lang="zh-Hans">请依次确认：① 电脑「系统设置 → 通用 → 共享」已开启<strong>屏幕共享</strong>（非关闭状态）；② 两台设备在同一局域网或私有网络内；③ 手机「设置 › 隐私与安全性 › 本地网络」已允许 Yesman 访问。</span>
-            <span data-lang="zh-Hant">請依序確認：① 電腦「系統設定 → 一般 → 共享」已開啟<strong>螢幕共享</strong>；② 兩台裝置在同一區域網路或私有網路內；③ 手機「設定 › 隱私權與安全性 › 區域網路」已允許 Yesman 存取。</span>
-          </div>
-        </details>
+      <section class="doc-section" id="faq">
+        <h2>
+          <span data-lang="en">Frequently Asked Questions</span>
+          <span data-lang="zh-Hans">常见问题</span>
+          <span data-lang="zh-Hant">常見問題</span>
+        </h2>
 
-        <details class="faq-item">
-          <summary>
-            <span data-lang="en">Can I connect when my computer is locked or at the login window?</span>
-            <span data-lang="zh-Hans">电脑锁屏或刚重启在登录界面时能连上吗？</span>
-            <span data-lang="zh-Hant">電腦鎖定或剛重啟在登入畫面時能連上嗎？</span>
-          </summary>
-          <div class="faq-body">
-            <span data-lang="en">Yes. Because built-in Screen Sharing runs at the system level, you can connect even when the display is asleep, locked, or waiting at the login screen, and unlock your account directly from Yesman.</span>
-            <span data-lang="zh-Hans">可以。系统自带屏幕共享属于系统级服务，即使电脑息屏、锁屏或重启后停在登录窗口，依然可以直接连入并在手机上安全输入登录密码解锁进入桌面。</span>
-            <span data-lang="zh-Hant">可以。系統內建螢幕共享屬於系統級服務，即使電腦休眠、鎖定或重啟後停在登入視窗，依然可以直接連入並在手機上安全輸入登入密碼解鎖進入桌面。</span>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary>
-            <span data-lang="en">Why does my computer's physical screen dim when using a Virtual Display?</span>
-            <span data-lang="zh-Hans">使用虚拟显示器时，为什么电脑实体屏幕会熄灭？</span>
-            <span data-lang="zh-Hant">使用虛擬顯示器時，為什麼電腦實體螢幕會熄滅？</span>
-          </summary>
-          <div class="faq-body">
-            <span data-lang="en">In native High-Performance virtual display mode, macOS automatically blanks the physical screen for privacy while you work remotely, and restores it shortly after you disconnect. You can also switch to sharing the physical display from the control panel.</span>
-            <span data-lang="zh-Hans">这是系统原生高性能虚拟屏自带的隐私防窥机制：远程连接时自动熄灭电脑实体屏幕，断开连接约十余秒后自动恢复点亮。若需要双屏同显，可在控制面板切换为共享实体屏幕。</span>
-            <span data-lang="zh-Hant">這是系統原生高效能虛擬螢幕內建的隱私防窺機制：遠端連線時自動熄滅電腦實體螢幕，斷線約十餘秒後自動恢復點亮。若需要同時顯示，可在控制面板切換為共享實體螢幕。</span>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary>
-            <span data-lang="en">How do I adjust keyboard transparency or type Chinese smoothly?</span>
-            <span data-lang="zh-Hans">如何调节半透明键盘，或流畅输入中文？</span>
-            <span data-lang="zh-Hant">如何調整半透明鍵盤，或流暢輸入中文？</span>
-          </summary>
-          <div class="faq-body">
-            <span data-lang="en">Open Settings › Keyboard to adjust the docked desktop keyboard's opacity slider anytime. You can type using your mobile system keyboard (with dictation and our frosted top shortcut bar) or tap the language key on the docked keyboard to type directly with your computer's input methods.</span>
-            <span data-lang="zh-Hans">前往「设置 › 键盘」即可自由调节常驻全键盘的透明度。日常打字可用系统键盘与听写（顶部配有半透明磨砂快捷条），或切到常驻全键盘按「中/英」键直接调用电脑自身输入法。</span>
-            <span data-lang="zh-Hant">前往「設定 › 鍵盤」即可自由調整常駐全鍵盤的透明度。日常打字可用系統鍵盤與聽寫（頂部配有半透明磨砂快速列），或切到常駐全鍵盤按「中/英」鍵直接呼叫電腦自身輸入法。</span>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary>
-            <span data-lang="en">Does Picture-in-Picture keep desktop audio playing in the background?</span>
-            <span data-lang="zh-Hans">切换其他 App 时画中画和声音会中断吗？</span>
-            <span data-lang="zh-Hant">切換其他 App 時子母畫面與聲音會中斷嗎？</span>
-          </summary>
-          <div class="faq-body">
-            <span data-lang="en">When Picture-in-Picture is enabled in Settings, switching away from Yesman automatically opens a live mini-window and keeps synchronized audio streaming until you return or disconnect.</span>
-            <span data-lang="zh-Hans">开启设置中的「切到别的 App 时画中画」后，离开 Yesman 会自动弹出悬浮小窗并持续播放电脑声音，回到 App 时自动收起小窗，会话不中断。</span>
-            <span data-lang="zh-Hant">開啟設定中的「切到別的 App 時子母畫面」後，離開 Yesman 會自動彈出懸浮小窗並持續播放電腦聲音，回到 App 時自動收起小窗，工作階段不中斷。</span>
-          </div>
-        </details>
-
-        <details class="faq-item">
-          <summary>
-            <span data-lang="en">How do I report a bug or request a feature?</span>
-            <span data-lang="zh-Hans">如何联系我们、反馈问题或提建议？</span>
-            <span data-lang="zh-Hant">如何聯絡我們、回報問題或提建議？</span>
-          </summary>
-          <div class="faq-body">
-            <span data-lang="en">Please open an issue on <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> with your device model and OS version — we read and respond promptly.</span>
-            <span data-lang="zh-Hans">欢迎前往 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交反馈并附上设备型号与系统版本，我们会尽快回复。</span>
-            <span data-lang="zh-Hant">歡迎前往 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交回饋並附上裝置型號與系統版本，我們會儘快回覆。</span>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <div class="dl-cards" style="margin-top: 38px;">
-      <div class="dl-card">
-        <div>
-          <h2>
-            <span data-lang="en">Yesman Mobile &amp; Tablet</span>
-            <span data-lang="zh-Hans">Yesman 手机与平板端</span>
-            <span data-lang="zh-Hant">Yesman 手機與平板端</span>
-          </h2>
-          <p>
-            <span data-lang="en">Free on the App Store. Connects natively to built-in Screen Sharing with zero host install.</span>
-            <span data-lang="zh-Hans">免费上架 App Store，原生直连系统屏幕共享，适配手机、平板与折叠屏。</span>
-            <span data-lang="zh-Hant">免費上架 App Store，原生直連系統螢幕共享，適配手機、平板與折疊螢幕。</span>
-          </p>
+        <div class="faq-search-wrap">
+          <label class="faq-search-label" for="faq-search">
+            <span data-lang="en">Filter questions</span>
+            <span data-lang="zh-Hans">检索问题关键词</span>
+            <span data-lang="zh-Hant">搜尋問題關鍵字</span>
+          </label>
+          <input
+            id="faq-search"
+            class="faq-search"
+            type="search"
+            placeholder="搜索问题，如：屏幕共享、连不上、虚拟屏、半透明键盘、中文、声音…"
+            data-placeholder-en="Type to filter (e.g. Screen Sharing, connection, virtual display, keyboard, audio)…"
+            data-placeholder-zh-Hans="搜索问题，如：屏幕共享、连不上、虚拟屏、半透明键盘、中文、声音…"
+            data-placeholder-zh-Hant="搜尋問題，如：螢幕共享、連不上、虛擬螢幕、半透明鍵盤、中文、聲音…"
+          >
         </div>
-        <div>
-          <a class="btn btn-primary" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
-            <span data-lang="en">Open in App Store</span>
-            <span data-lang="zh-Hans">前往 App Store 下载</span>
-            <span data-lang="zh-Hant">前往 App Store 下載</span>
-          </a>
-        </div>
-      </div>
 
-      <div class="dl-card">
-        <div>
-          <h2>
-            <span data-lang="en">Legacy Companion (1.0.x Compatibility)</span>
-            <span data-lang="zh-Hans">旧版 Mac 兼容助手（1.0.x 归档）</span>
-            <span data-lang="zh-Hant">舊版 Mac 相容助手（1.0.x 封存）</span>
-          </h2>
-          <p>
-            <span data-lang="en">Not needed for native Screen Sharing. Kept available for users on Yesman 1.0.x or legacy pairing mode (requires macOS 14+, Apple notarized).</span>
-            <span data-lang="zh-Hans">使用系统原生屏幕共享时无需安装。仅供 Yesman 1.0.x 老版本或兼容模式使用（macOS 14+ · Apple 签名公证）。</span>
-            <span data-lang="zh-Hant">使用系統原生螢幕共享時無需安裝。僅供 Yesman 1.0.x 舊版本或相容模式使用（macOS 14+ · Apple 簽署公證）。</span>
-          </p>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>
+              <span data-lang="en">Can't discover or connect to my computer?</span>
+              <span data-lang="zh-Hans">搜不到或连不上电脑怎么办？</span>
+              <span data-lang="zh-Hant">找不到或連不上電腦怎麼辦？</span>
+            </h3>
+            <p>
+              <span data-lang="en">Confirm that <strong>Screen Sharing</strong> is turned on in System Settings › General › Sharing, both devices are on the same local Wi-Fi or private network, and <span translate="no">Yesman</span> has Local Network permission enabled in your phone's Settings › Privacy &amp; Security › Local Network.</span>
+              <span data-lang="zh-Hans">请依次确认：① 电脑「系统设置 › 通用 › 共享」已开启<strong>屏幕共享</strong>；② 两台设备在同一局域网或私有网络内；③ 手机「设置 › 隐私与安全性 › 本地网络」已允许 <span translate="no">Yesman</span> 访问。</span>
+              <span data-lang="zh-Hant">請依序確認：① 電腦「系統設定 › 一般 › 共享」已開啟<strong>螢幕共享</strong>；② 兩台裝置在同一區域網路或私有網路內；③ 手機「設定 › 隱私權與安全性 › 區域網路」已允許 <span translate="no">Yesman</span> 存取。</span>
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <span data-lang="en">Can I connect when my computer is locked or at the login window?</span>
+              <span data-lang="zh-Hans">电脑锁屏或刚重启在登录界面时能连上吗？</span>
+              <span data-lang="zh-Hant">電腦鎖定或剛重啟在登入畫面時能連上嗎？</span>
+            </h3>
+            <p>
+              <span data-lang="en">Yes. Because built-in Screen Sharing runs at the system level, you can connect even when the display is asleep, locked, or waiting at the login window, and sign straight back into your account from <span translate="no">Yesman</span>.</span>
+              <span data-lang="zh-Hans">可以。系统自带屏幕共享属于系统级服务，即使电脑息屏、锁屏或重启后停在登录窗口，依然可以直接连入并在手机上安全输入登录密码进入桌面。</span>
+              <span data-lang="zh-Hant">可以。系統內建螢幕共享屬於系統級服務，即使電腦休眠、鎖定或重啟後停在登入視窗，依然可以直接連入並在手機上安全輸入登入密碼進入桌面。</span>
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <span data-lang="en">Why does my computer's physical screen dim during Virtual Display mode?</span>
+              <span data-lang="zh-Hans">使用虚拟显示器时，为什么电脑实体屏幕会熄灭？</span>
+              <span data-lang="zh-Hant">使用虛擬顯示器時，為什麼電腦實體螢幕會熄滅？</span>
+            </h3>
+            <p>
+              <span data-lang="en">In native High-Performance virtual display mode, macOS blanks the physical screen for privacy while you work remotely, and wakes it again shortly after you disconnect. Switch to sharing the physical display from the control panel anytime if you want both screens lit.</span>
+              <span data-lang="zh-Hans">这是系统原生高性能虚拟屏自带的隐私防窥机制：远程连接时自动熄灭电脑实体屏幕，断开连接约十余秒后自动恢复点亮。若需要同时显示，可在控制面板切换为共享实体屏幕。</span>
+              <span data-lang="zh-Hant">這是系統原生高效能虛擬螢幕內建的隱私防窺機制：遠端連線時自動熄滅電腦實體螢幕，斷線約十餘秒後自動恢復點亮。若需要同時顯示，可在控制面板切換為共享實體螢幕。</span>
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <span data-lang="en">How do I adjust keyboard transparency or type Chinese smoothly?</span>
+              <span data-lang="zh-Hans">如何调节半透明键盘，或流畅输入中文？</span>
+              <span data-lang="zh-Hant">如何調整半透明鍵盤，或流暢輸入中文？</span>
+            </h3>
+            <p>
+              <span data-lang="en">Open Settings › Keyboard to tune the docked desktop keyboard's opacity slider anytime. Type with your mobile system keyboard (with dictation and our translucent frosted top shortcut bar) or tap the language key on the docked keyboard to type directly using your computer's input methods.</span>
+              <span data-lang="zh-Hans">前往「设置 › 键盘」即可自由调节常驻全键盘的透明度。日常打字可用系统键盘与听写（顶部配有半透明磨砂快捷条），或切到常驻全键盘按「中/英」键直接调用电脑自身输入法。</span>
+              <span data-lang="zh-Hant">前往「設定 › 鍵盤」即可自由調整常駐全鍵盤的透明度。日常打字可用系統鍵盤與聽寫（頂部配有半透明磨砂快速列），或切到常駐全鍵盤按「中/英」鍵直接呼叫電腦自身輸入法。</span>
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <span data-lang="en">Does Picture-in-Picture keep desktop audio playing in the background?</span>
+              <span data-lang="zh-Hans">切换其他 App 时画中画和声音会中断吗？</span>
+              <span data-lang="zh-Hant">切換其他 App 時子母畫面與聲音會中斷嗎？</span>
+            </h3>
+            <p>
+              <span data-lang="en">When Picture-in-Picture is switched on in Settings, leaving <span translate="no">Yesman</span> opens a live mini-window and keeps synchronized audio streaming until you return or disconnect.</span>
+              <span data-lang="zh-Hans">开启设置中的「切到别的 App 时画中画」后，离开 <span translate="no">Yesman</span> 会自动弹出悬浮小窗并持续播放电脑声音，回到 App 时自动收起小窗，会话不中断。</span>
+              <span data-lang="zh-Hant">開啟設定中的「切到別的 App 時子母畫面」後，離開 <span translate="no">Yesman</span> 會自動彈出懸浮小窗並持續播放電腦聲音，回到 App 時自動收起小窗，工作階段不中斷。</span>
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <span data-lang="en">How do I report a bug or request a feature?</span>
+              <span data-lang="zh-Hans">如何联系我们、反馈问题或提建议？</span>
+              <span data-lang="zh-Hant">如何聯絡我們、回報問題或提建議？</span>
+            </h3>
+            <p>
+              <span data-lang="en">Open an issue on <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> with your device model and OS version so we can reproduce and follow up promptly.</span>
+              <span data-lang="zh-Hans">欢迎前往 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交反馈并附上设备型号与系统版本，我们会尽快回复。</span>
+              <span data-lang="zh-Hant">歡迎前往 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交回饋並附上裝置型號與系統版本，我們會儘快回覆。</span>
+            </p>
+          </article>
         </div>
-        <div>
-          <a class="btn btn-secondary" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.0.16.dmg">
-            <span data-lang="en">Download Yesman for Mac (1.0.16)</span>
-            <span data-lang="zh-Hans">下载兼容版 Yesman for Mac</span>
-            <span data-lang="zh-Hant">下載相容版 Yesman for Mac</span>
-          </a>
-          <div class="dl-meta">
-            <a href="https://github.com/caspianchan31/yesman-site/releases" target="_blank" rel="noopener">
-              <span data-lang="en">View all release archives →</span>
-              <span data-lang="zh-Hans">查看全部历史归档版本 →</span>
-              <span data-lang="zh-Hant">檢視全部歷史封存版本 →</span>
-            </a>
+
+        <p class="faq-empty" id="faq-empty" role="status">
+          <span data-lang="en">No matching questions found. Try a shorter keyword or open an issue on GitHub.</span>
+          <span data-lang="zh-Hans">未找到匹配条目，可尝试换个关键词或前往 GitHub Issues 提问。</span>
+          <span data-lang="zh-Hant">未找到符合項目，可嘗試換個關鍵字或前往 GitHub Issues 提問。</span>
+        </p>
+      </section>
+
+      <section class="doc-section" id="downloads">
+        <h2>
+          <span data-lang="en">Downloads</span>
+          <span data-lang="zh-Hans">下载与历史归档</span>
+          <span data-lang="zh-Hant">下載與歷史封存</span>
+        </h2>
+
+        <div class="dl-rows">
+          <div class="dl-row">
+            <div>
+              <h3>
+                <span data-lang="en"><span translate="no">Yesman</span> Mobile &amp; Tablet</span>
+                <span data-lang="zh-Hans"><span translate="no">Yesman</span> 手机与平板端</span>
+                <span data-lang="zh-Hant"><span translate="no">Yesman</span> 手機與平板端</span>
+              </h3>
+              <p>
+                <span data-lang="en">Free on the App Store. Connects directly to built-in Screen Sharing with zero host install.</span>
+                <span data-lang="zh-Hans">免费上架 App Store，原生直连系统屏幕共享，适配手机、平板与折叠屏。</span>
+                <span data-lang="zh-Hant">免費上架 App Store，原生直連系統螢幕共享，適配手機、平板與折疊螢幕。</span>
+              </p>
+            </div>
+            <div class="dl-row-actions">
+              <a class="btn btn-primary" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+                <span data-lang="en">Open in App Store</span>
+                <span data-lang="zh-Hans">前往 App Store 下载</span>
+                <span data-lang="zh-Hant">前往 App Store 下載</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="dl-row" id="legacy">
+            <div>
+              <h3>
+                <span data-lang="en">Legacy Companion (1.0.x Compatibility)</span>
+                <span data-lang="zh-Hans">旧版 Mac 兼容助手（1.0.x 归档）</span>
+                <span data-lang="zh-Hant">舊版 Mac 相容助手（1.0.x 封存）</span>
+              </h3>
+              <p>
+                <span data-lang="en">Not needed for native Screen Sharing. Kept online for users on <span translate="no">Yesman</span> 1.0.x or legacy pairing mode (macOS 14+, Apple notarized).</span>
+                <span data-lang="zh-Hans">使用系统原生屏幕共享时无需安装。仅供 <span translate="no">Yesman</span> 1.0.x 老版本或兼容模式使用（macOS 14+，Apple 签名公证）。</span>
+                <span data-lang="zh-Hant">使用系統原生螢幕共享時無需安裝。僅供 <span translate="no">Yesman</span> 1.0.x 舊版本或相容模式使用（macOS 14+，Apple 簽署公證）。</span>
+              </p>
+            </div>
+            <div class="dl-row-actions">
+              <a class="btn btn-secondary" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.0.16.dmg">
+                <span data-lang="en">Download Legacy DMG (1.0.16)</span>
+                <span data-lang="zh-Hans">下载兼容版 DMG (1.0.16)</span>
+                <span data-lang="zh-Hant">下載相容版 DMG (1.0.16)</span>
+              </a>
+              <a class="dl-sub-link" href="https://github.com/caspianchan31/yesman-site/releases" target="_blank" rel="noopener">
+                <span data-lang="en">View all release archives →</span>
+                <span data-lang="zh-Hans">查看全部历史归档版本 →</span>
+                <span data-lang="zh-Hant">檢視全部歷史封存版本 →</span>
+              </a>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>© 2026 Yesman. All rights reserved.</div>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span translate="no">Yesman</span>
+        <span>© 2026</span>
+      </div>
       <div class="footer-links">
         <a href="./">Home / 首页</a>
         <a href="privacy.html">Privacy Policy / 隐私政策</a>

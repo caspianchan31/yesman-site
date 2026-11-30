@@ -2,19 +2,26 @@
 <html lang="zh-Hans" data-active-lang="zh-Hans">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yesman 隐私政策 / Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f9">
+  <title>Yesman: Privacy Policy / 隐私政策</title>
   <meta name="description" content="Yesman does not collect, store, or sell any personal data. All sessions connect directly and encrypted between your own devices.">
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="nav-wrap">
-    <div class="container nav">
+  <a class="skip-link" href="#main">
+    <span data-lang="en">Skip to content</span>
+    <span data-lang="zh-Hans">跳至正文</span>
+    <span data-lang="zh-Hant">跳至正文</span>
+  </a>
+
+  <header class="site-nav">
+    <div class="wrap nav-row">
       <a class="brand" href="./">
-        <img src="assets/icon-192.png" alt="Yesman">
-        <span>Yesman</span>
+        <img src="assets/icon-192.png" alt="Yesman app icon" width="30" height="30">
+        <span translate="no">Yesman</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="./">
@@ -39,18 +46,55 @@
           <button class="lang-btn" type="button" data-set-lang="zh-Hans">简</button>
           <button class="lang-btn" type="button" data-set-lang="zh-Hant">繁</button>
         </div>
+        <a class="btn btn-primary btn-nav" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+          <span data-lang="en">App Store</span>
+          <span data-lang="zh-Hans">下载 App</span>
+          <span data-lang="zh-Hant">下載 App</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <section class="page-hero">
-    <div class="container-narrow">
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <a class="drawer-link" href="./">
+      <span data-lang="en">Home</span>
+      <span data-lang="zh-Hans">首页</span>
+      <span data-lang="zh-Hant">首頁</span>
+    </a>
+    <a class="drawer-link" href="support.html">
+      <span data-lang="en">Support &amp; FAQ</span>
+      <span data-lang="zh-Hans">技术支持与常见问题</span>
+      <span data-lang="zh-Hant">技術支援與常見問題</span>
+    </a>
+    <a class="drawer-link" href="privacy.html" aria-current="page">
+      <span data-lang="en">Privacy Policy</span>
+      <span data-lang="zh-Hans">隐私政策</span>
+      <span data-lang="zh-Hant">隱私政策</span>
+    </a>
+    <div class="drawer-foot">
+      <a class="btn btn-primary" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+        <span data-lang="en">Download on the App Store</span>
+        <span data-lang="zh-Hans">在 App Store 下载</span>
+        <span data-lang="zh-Hant">在 App Store 下載</span>
+      </a>
+    </div>
+  </div>
+
+  <section class="page-head">
+    <div class="wrap-narrow">
       <h1>
         <span data-lang="en">Privacy Policy</span>
         <span data-lang="zh-Hans">Yesman 隐私政策</span>
         <span data-lang="zh-Hant">Yesman 隱私政策</span>
       </h1>
-      <p>
+      <p class="tabular">
         <span data-lang="en">Effective November 19, 2026 · Updated November 30, 2026</span>
         <span data-lang="zh-Hans">生效日期：2026 年 11 月 19 日 · 最近更新：2026 年 11 月 30 日</span>
         <span data-lang="zh-Hant">生效日期：2026 年 11 月 19 日 · 最近更新：2026 年 11 月 30 日</span>
@@ -58,92 +102,97 @@
     </div>
   </section>
 
-  <main class="container-narrow" style="padding-bottom: 48px;">
-    <div class="privacy-pills">
-      <div class="privacy-pill">
-        <strong>
-          <span data-lang="en">Zero Data Collected</span>
-          <span data-lang="zh-Hans">不收集任何数据</span>
-          <span data-lang="zh-Hant">不收集任何資料</span>
-        </strong>
-        <span>
-          <span data-lang="en">No accounts, no ads, no analytics or crash SDKs.</span>
-          <span data-lang="zh-Hans">无账号系统，无广告、统计或崩溃上报组件。</span>
-          <span data-lang="zh-Hant">無帳號系統，無廣告、統計或當機回報元件。</span>
-        </span>
+  <main id="main" class="subpage-body">
+    <div class="wrap-narrow">
+      <div class="privacy-strip">
+        <div>
+          <strong>
+            <span data-lang="en">Zero Data Collected</span>
+            <span data-lang="zh-Hans">不收集任何数据</span>
+            <span data-lang="zh-Hant">不收集任何資料</span>
+          </strong>
+          <span>
+            <span data-lang="en">No accounts, no ads, no analytics or crash SDKs.</span>
+            <span data-lang="zh-Hans">无账号系统，无广告、统计或崩溃上报组件。</span>
+            <span data-lang="zh-Hant">無帳號系統，無廣告、統計或當機回報元件。</span>
+          </span>
+        </div>
+        <div>
+          <strong>
+            <span data-lang="en">Direct Device-to-Device</span>
+            <span data-lang="zh-Hans">设备间加密直连</span>
+            <span data-lang="zh-Hant">裝置間加密直連</span>
+          </strong>
+          <span>
+            <span data-lang="en">Nothing passes through servers operated by us.</span>
+            <span data-lang="zh-Hans">不经过我们运营的任何中继或云端服务器。</span>
+            <span data-lang="zh-Hant">不經過我們營運的任何中繼或雲端伺服器。</span>
+          </span>
+        </div>
+        <div>
+          <strong>
+            <span data-lang="en">Local Keychain Only</span>
+            <span data-lang="zh-Hans">仅存本机钥匙串</span>
+            <span data-lang="zh-Hant">僅存本機鑰匙圈</span>
+          </strong>
+          <span>
+            <span data-lang="en">Deleting the app removes all saved settings and credentials.</span>
+            <span data-lang="zh-Hans">登录凭据与密钥存于系统钥匙串，卸载即清除。</span>
+            <span data-lang="zh-Hant">登入憑證與金鑰存於系統鑰匙圈，移除即清除。</span>
+          </span>
+        </div>
       </div>
-      <div class="privacy-pill">
-        <strong>
-          <span data-lang="en">Direct Device-to-Device</span>
-          <span data-lang="zh-Hans">设备间加密直连</span>
-          <span data-lang="zh-Hant">裝置間加密直連</span>
-        </strong>
-        <span>
-          <span data-lang="en">Nothing passes through servers operated by us.</span>
-          <span data-lang="zh-Hans">不经过我们运营的任何中继或云端服务器。</span>
-          <span data-lang="zh-Hant">不經過我們營運的任何中繼或雲端伺服器。</span>
-        </span>
-      </div>
-      <div class="privacy-pill">
-        <strong>
-          <span data-lang="en">Local Keychain Only</span>
-          <span data-lang="zh-Hans">仅存本机钥匙串</span>
-          <span data-lang="zh-Hant">僅存本機鑰匙圈</span>
-        </strong>
-        <span>
-          <span data-lang="en">Deleting the app clears all saved settings &amp; credentials.</span>
-          <span data-lang="zh-Hans">登录凭据与密钥存于系统钥匙串，卸载即清除。</span>
-          <span data-lang="zh-Hant">登入憑證與金鑰存於系統鑰匙圈，移除即清除。</span>
-        </span>
-      </div>
+
+      <!-- Full Chinese Policy (Always visible for compliance) -->
+      <article class="doc-section">
+        <h2>一、我们不收集任何数据</h2>
+        <p><span translate="no">Yesman</span>（iOS / iPadOS / macOS）不收集、不存储、不出售任何个人信息。App 内没有账号系统，没有广告、第三方统计或崩溃上报组件。</p>
+
+        <h2>二、数据如何流动</h2>
+        <p><span translate="no">Yesman</span> 直接连接到你电脑系统自带的屏幕共享服务（或兼容模式的本机助手）。所有屏幕画面、系统声音、键盘鼠标输入、剪贴板文字与发送的文件只在你自己的设备之间经局域网或你的私有网络加密直传，绝不经过我们运营的任何服务器。</p>
+
+        <h2>三、保存在你设备上的内容</h2>
+        <p>你添加的主机名称、地址与偏好设置仅保存在设备本地；系统登录凭据与配对密钥保存在设备本地的加密系统钥匙串中，绝不上传。删除 App 即可完整清除。</p>
+
+        <h2>四、系统权限说明</h2>
+        <p><strong>本地网络：</strong>用于在局域网内自动发现你的电脑，并通过局域网或私有网络建立直连。<br>
+        <strong>麦克风与语音识别：</strong>仅在你主动使用语音输入或按住说话功能时将语音转为文字发送到已连接的电脑，音频不上传至我们运营的服务器。<br>
+        <strong>相机：</strong>仅在兼容模式扫描配对二维码时按需使用，图像不保存、不上传。<br>
+        <strong>（旧版兼容助手可选）屏幕录制与辅助功能：</strong>仅在使用旧版桌面助手时用于采集画面和执行你在移动设备上的操作；使用系统原生屏幕共享模式时无需安装该助手。</p>
+
+        <h2>五、联系我们</h2>
+        <p>如有隐私相关疑问，请通过 App Store 页面上的开发者联系方式或在 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 与我们联系。</p>
+      </article>
+
+      <!-- Full English Policy (Always visible for compliance) -->
+      <article class="doc-section">
+        <h2>1. We collect no data</h2>
+        <p><span translate="no">Yesman</span> (iOS, iPadOS, and macOS) does not collect, store, or sell any personal information. There are no user accounts, ads, analytics, or third-party crash-reporting SDKs.</p>
+
+        <h2>2. How data moves</h2>
+        <p><span translate="no">Yesman</span> connects directly to your computer's built-in Screen Sharing service (or the optional legacy companion). Screen video, audio, keyboard and pointer input, clipboard text, and transferred files travel encrypted strictly between your own devices over your local Wi-Fi or private network. Nothing passes through servers operated by us.</p>
+
+        <h2>3. What stays on your device</h2>
+        <p>Saved host names, addresses, and app settings remain locally on your device; login credentials and pairing keys are stored securely in your device's encrypted system Keychain and are never uploaded. Deleting the app removes them.</p>
+
+        <h2>4. Permissions</h2>
+        <p><strong>Local Network:</strong> Used to automatically discover computers on your local Wi-Fi and establish direct connections over your local or private network.<br>
+        <strong>Microphone &amp; Speech Recognition:</strong> Used only when you actively invoke voice input to transcribe speech into text for your connected computer; no audio is sent to servers operated by us.<br>
+        <strong>Camera:</strong> Used optionally only if scanning a pairing QR code in legacy mode; images are never saved or uploaded.<br>
+        <strong>Screen Recording &amp; Accessibility (legacy companion only):</strong> Not required for built-in Screen Sharing; used only if you choose to run the legacy desktop companion.</p>
+
+        <h2>5. Contact</h2>
+        <p>For privacy questions, please use the developer contact on the App Store page or open an issue at <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>
+      </article>
     </div>
-
-    <!-- Chinese Full Policy -->
-    <article class="prose-card">
-      <h2>一、我们不收集任何数据</h2>
-      <p>Yesman（iOS / iPadOS / macOS）不收集、不存储、不出售任何个人信息。App 内没有账号系统，没有广告、第三方统计或崩溃上报组件。</p>
-
-      <h2>二、数据如何流动</h2>
-      <p>Yesman 直接连接到你电脑系统自带的屏幕共享服务（或兼容模式的本机助手）。所有屏幕画面、系统声音、键盘鼠标输入、剪贴板文字与发送的文件只在你自己的设备之间经局域网或你的私有网络加密直传，绝不经过我们运营的任何服务器。</p>
-
-      <h2>三、保存在你设备上的内容</h2>
-      <p>你添加的主机名称、地址与偏好设置仅保存在设备本地；系统登录凭据与配对密钥保存在设备本地的加密系统钥匙串中，绝不上传。删除 App 即可完整清除。</p>
-
-      <h2>四、系统权限说明</h2>
-      <p><strong>本地网络：</strong>用于在局域网内自动发现你的电脑，并通过局域网或私有网络建立直连。<br>
-      <strong>麦克风与语音识别：</strong>仅在你主动使用语音输入或按住说话功能时将语音转为文字发送到已连接的电脑，音频不上传至我们运营的服务器。<br>
-      <strong>相机：</strong>仅在兼容模式扫描配对二维码时按需使用，图像不保存、不上传。<br>
-      <strong>（旧版兼容助手可选）屏幕录制与辅助功能：</strong>仅在使用旧版桌面助手时用于采集画面和执行你在移动设备上的操作；使用系统原生屏幕共享模式时无需安装该助手。</p>
-
-      <h2>五、联系我们</h2>
-      <p>如有隐私相关疑问，请通过 App Store 页面上的开发者联系方式或在 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 与我们联系。</p>
-    </article>
-
-    <!-- English Full Policy -->
-    <article class="prose-card">
-      <h2>1. We collect no data</h2>
-      <p>Yesman (iOS, iPadOS, and macOS) does not collect, store, or sell any personal information. There are no user accounts, ads, analytics, or third-party crash-reporting SDKs.</p>
-
-      <h2>2. How data moves</h2>
-      <p>Yesman connects directly to your computer's built-in Screen Sharing service (or the optional legacy companion). Screen video, audio, keyboard and pointer input, clipboard text, and transferred files travel encrypted strictly between your own devices over your local Wi-Fi or private network. Nothing passes through servers operated by us.</p>
-
-      <h2>3. What stays on your device</h2>
-      <p>Saved host names, addresses, and app settings remain locally on your device; login credentials and pairing keys are stored securely in your device's encrypted system Keychain and are never uploaded. Deleting the app removes them.</p>
-
-      <h2>4. Permissions</h2>
-      <p><strong>Local Network:</strong> Used to automatically discover computers on your local Wi-Fi and establish direct connections over your local or private network.<br>
-      <strong>Microphone &amp; Speech Recognition:</strong> Used only when you actively invoke voice input to transcribe speech into text for your connected computer; no audio is sent to servers operated by us.<br>
-      <strong>Camera:</strong> Used optionally only if scanning a pairing QR code in legacy mode; images are never saved or uploaded.<br>
-      <strong>Screen Recording &amp; Accessibility (legacy companion only):</strong> Not required for built-in Screen Sharing; used only if you choose to run the legacy desktop companion.</p>
-
-      <h2>5. Contact</h2>
-      <p>For privacy questions, please use the developer contact on the App Store page or open an issue at <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>
-    </article>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>© 2026 Yesman. All rights reserved.</div>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span translate="no">Yesman</span>
+        <span>© 2026</span>
+      </div>
       <div class="footer-links">
         <a href="./">Home / 首页</a>
         <a href="support.html">Support / 技术支持</a>
