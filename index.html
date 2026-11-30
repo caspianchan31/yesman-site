@@ -1,41 +1,663 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en" data-active-lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yesman 隐私政策 / Privacy Policy</title>
-<style>
-body{margin:0;background:#fafafa;color:#1d1d1f;font:16px/1.65 -apple-system,"PingFang SC",sans-serif}
-main{max-width:720px;margin:0 auto;padding:40px 20px}
-h1{font-size:28px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 8px}
-.muted{color:#6e6e73}
-hr{border:0;border-top:1px solid #e5e5ea;margin:36px 0}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yesman — Remote Desktop Built for Touch &amp; Speed</title>
+  <meta name="description" content="Yesman puts your computer in your pocket. Low-latency remote desktop with dedicated display sizing, translucent docked keyboard, foldable laptop mode, picture-in-picture, and end-to-end private direct connection.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yesman — Your Computer, Natively in Your Pocket">
+  <meta property="og:description" content="Low-latency, private remote desktop for phone, tablet, and foldable screens. Zero accounts, zero relay servers, zero data collected.">
+  <meta property="og:image" content="https://caspianchan31.github.io/yesman-site/assets/og-card.png">
+  <meta property="og:url" content="https://caspianchan31.github.io/yesman-site/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yesman — Remote Desktop">
+  <meta name="twitter:description" content="Your computer, natively in your pocket. Direct, private, ultra-low latency.">
+  <meta name="twitter:image" content="https://caspianchan31.github.io/yesman-site/assets/og-card.png">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Yesman",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "iOS, iPadOS, macOS",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://caspianchan31.github.io/yesman-site/",
+    "downloadUrl": "https://apps.apple.com/app/id6836645485",
+    "description": "Low-latency private remote desktop with dedicated display sizing, docked keyboard, foldable laptop mode, audio streaming, and picture-in-picture."
+  }
+  </script>
 </head>
-<body><main>
-<h1>Yesman 隐私政策</h1>
-<p class="muted">生效日期：2026 年 11 月 19 日</p>
-<h2>我们不收集任何数据</h2>
-<p>Yesman（iOS / iPadOS / macOS）不收集、不存储、不出售任何个人信息。App 内没有账号系统，没有广告、统计或崩溃上报组件。</p>
-<h2>数据如何流动</h2>
-<p>屏幕画面、声音、键盘鼠标输入和剪贴板内容只在你自己的设备之间传输：经由你自己的 Tailscale 私有网络（WireGuard 端到端加密）或你的局域网直连，不经过我们运营的任何服务器。</p>
-<h2>保存在你设备上的内容</h2>
-<p>你添加的主机地址与名称、App 设置保存在设备本地；配对密钥保存在系统钥匙串中。删除 App 即可清除。</p>
-<h2>权限</h2>
-<p>相机：仅用于扫描 Mac 上显示的配对二维码，图像不保存、不上传。本地网络：用于连接你的 Mac。Mac 端需要“屏幕录制”和“辅助功能”权限，用于采集画面和执行你在手机上的操作，内容只发送给你配对过的设备。</p>
-<h2>联系我们</h2>
-<p>如有疑问，请通过 App Store 页面上的开发者联系方式与我们联系。</p>
-<hr>
-<h1>Yesman Privacy Policy</h1>
-<p class="muted">Effective November 19, 2026</p>
-<h2>We collect no data</h2>
-<p>Yesman (iOS, iPadOS and macOS) does not collect, store or sell any personal information. There are no accounts, ads, analytics or crash-reporting SDKs.</p>
-<h2>How data moves</h2>
-<p>Screen images, audio, keyboard and pointer input, and clipboard text travel only between your own devices — over your own Tailscale network (end-to-end encrypted with WireGuard) or your local network. Nothing passes through servers operated by us.</p>
-<h2>What stays on your device</h2>
-<p>Saved host names and addresses and app settings are stored locally; pairing keys are stored in the system Keychain. Deleting the app removes them.</p>
-<h2>Permissions</h2>
-<p>Camera is used only to scan the pairing QR code shown on your Mac; images are never saved or uploaded. Local Network is used to reach your Mac. On the Mac, Screen Recording and Accessibility are used to capture the screen and perform your input; content is sent only to devices you have paired.</p>
-<h2>Contact</h2>
-<p>For questions, use the developer contact on the App Store page.</p>
-</main></body></html>
+<body>
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a class="brand" href="./">
+        <img src="assets/icon-192.png" alt="Yesman">
+        <span>Yesman</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#stage">
+          <span data-lang="en">Experience</span>
+          <span data-lang="zh-Hans">交互体验</span>
+          <span data-lang="zh-Hant">互動體驗</span>
+        </a>
+        <a href="#features">
+          <span data-lang="en">Features</span>
+          <span data-lang="zh-Hans">核心能力</span>
+          <span data-lang="zh-Hant">核心能力</span>
+        </a>
+        <a href="support.html">
+          <span data-lang="en">Support &amp; Downloads</span>
+          <span data-lang="zh-Hans">下载与支持</span>
+          <span data-lang="zh-Hant">下載與支援</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="zh-Hans">隐私政策</span>
+          <span data-lang="zh-Hant">隱私政策</span>
+        </a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-set-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-set-lang="zh-Hans">简</button>
+          <button class="lang-btn" type="button" data-set-lang="zh-Hant">繁</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+          <span data-lang="en">App Store</span>
+          <span data-lang="zh-Hans">下载 App</span>
+          <span data-lang="zh-Hant">下載 App</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span data-lang="en">Direct · Encrypted · Zero Data Collected</span>
+          <span data-lang="zh-Hans">端到端直连 · 无中继服务器 · 零数据收集</span>
+          <span data-lang="zh-Hant">端對端直連 · 無中繼伺服器 · 零資料收集</span>
+        </div>
+
+        <h1>
+          <span data-lang="en">Your desktop, natively in your pocket.</span>
+          <span data-lang="zh-Hans">把你的电脑，装进口袋。</span>
+          <span data-lang="zh-Hant">把你的電腦，裝進口袋。</span>
+        </h1>
+
+        <p class="hero-lead">
+          <span data-lang="en">Ultra-low latency remote desktop built from the ground up for touch, tablets, and foldables. Connect directly over your own private or local network with crisp display scaling, docked desktop keyboard, audio, and picture-in-picture.</span>
+          <span data-lang="zh-Hans">专为触控、平板与折叠屏打造的高性能低延迟远程桌面。经由你自己的私有网络或局域网直连，带来铺满屏幕的高清视野、半透明常驻全键盘、折叠屏笔记本模式与画中画体验。</span>
+          <span data-lang="zh-Hant">專為觸控、平板與折疊螢幕打造的高效能低延遲遠端桌面。經由你自己的私有網路或區域網路直連，帶來滿版高解析視野、半透明常駐全鍵盤、折疊螢幕筆電模式與子母畫面體驗。</span>
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.16.65-2.86 1.47-.62.72-1.17 1.89-1.02 3.01 1.09.08 2.2-.55 2.87-1.37z"/></svg>
+            <span data-lang="en">Download on the App Store</span>
+            <span data-lang="zh-Hans">在 App Store 下载</span>
+            <span data-lang="zh-Hant">在 App Store 下載</span>
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.0.16.dmg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-lang="en">Download Desktop Companion</span>
+            <span data-lang="zh-Hans">下载桌面端安装包</span>
+            <span data-lang="zh-Hant">下載桌面端安裝檔</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>
+            <em style="font-style:normal" data-lang="en">Free &amp; Ad-Free</em>
+            <em style="font-style:normal" data-lang="zh-Hans">免费无广告</em>
+            <em style="font-style:normal" data-lang="zh-Hant">免費無廣告</em>
+          </span>
+          <span>
+            <em style="font-style:normal" data-lang="en">No Account Required</em>
+            <em style="font-style:normal" data-lang="zh-Hans">无需注册账号</em>
+            <em style="font-style:normal" data-lang="zh-Hant">無需註冊帳號</em>
+          </span>
+          <span>
+            <em style="font-style:normal" data-lang="en">Apple Signed &amp; Notarized</em>
+            <em style="font-style:normal" data-lang="zh-Hans">Apple 正式签名与公证</em>
+            <em style="font-style:normal" data-lang="zh-Hant">Apple 正式簽署與公證</em>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 4-Mode Stage -->
+    <section class="stage-section" id="stage">
+      <div class="container">
+        <div class="stage-shell">
+          <div class="stage-tabs" role="tablist" aria-label="Interactive feature preview">
+            <button class="stage-tab is-active" type="button" role="tab" data-mode="display">
+              <span data-lang="en">Dedicated Display</span>
+              <span data-lang="zh-Hans">专属高清屏</span>
+              <span data-lang="zh-Hant">專屬高解析螢幕</span>
+            </button>
+            <button class="stage-tab" type="button" role="tab" data-mode="keyboard">
+              <span data-lang="en">Translucent Keyboard</span>
+              <span data-lang="zh-Hans">半透明常驻键盘</span>
+              <span data-lang="zh-Hant">半透明常駐鍵盤</span>
+            </button>
+            <button class="stage-tab" type="button" role="tab" data-mode="fold">
+              <span data-lang="en">Foldable Laptop Mode</span>
+              <span data-lang="zh-Hans">折叠屏笔记本模式</span>
+              <span data-lang="zh-Hant">折疊螢幕筆電模式</span>
+            </button>
+            <button class="stage-tab" type="button" role="tab" data-mode="pip">
+              <span data-lang="en">PiP &amp; Hold-to-Speak</span>
+              <span data-lang="zh-Hans">画中画与按住说话</span>
+              <span data-lang="zh-Hant">子母畫面與按住說話</span>
+            </button>
+          </div>
+
+          <div class="stage-grid">
+            <div class="stage-canvas">
+              <div class="device-frame mode-phone" id="demo-device">
+                <div class="device-screen">
+                  <div class="dynamic-island" aria-hidden="true"></div>
+                  <div class="mock-desktop">
+                    <div class="mock-menubar">
+                      <span>● Workspace</span>
+                      <span>120Hz · 8ms</span>
+                    </div>
+                    <div class="mock-win" style="margin-top: 8px;">
+                      <div class="mock-win-head">
+                        <span class="mock-dot r"></span>
+                        <span class="mock-dot y"></span>
+                        <span class="mock-dot g"></span>
+                        <span class="mock-win-title">terminal — deploy</span>
+                      </div>
+                      <div class="mock-code">
+                        <div><span class="kw">$</span> build --release</div>
+                        <div><span class="str">✓</span> 113 tests passed (0.8s)</div>
+                        <div><span class="dim">→ Streaming 60fps HDR</span></div>
+                      </div>
+                    </div>
+                    <div class="mock-win">
+                      <div class="mock-win-head">
+                        <span class="mock-dot r"></span>
+                        <span class="mock-dot y"></span>
+                        <span class="mock-dot g"></span>
+                        <span class="mock-win-title">notes.md</span>
+                      </div>
+                      <div class="mock-code">
+                        <div><span class="kw">#</span> Release Checklist</div>
+                        <div>- Crisp text at native scale</div>
+                        <div>- Auto-reconnect verified</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mock-hud-pill">60 FPS · Direct</div>
+                  <div class="mock-edge-handle" aria-hidden="true"></div>
+
+                  <!-- Overlay 1: Dedicated Display Controls -->
+                  <div class="mock-overlay is-active" data-overlay="display">
+                    <div class="mock-control-sheet">
+                      <div class="mock-tile active">Ultra</div>
+                      <div class="mock-tile">Audio</div>
+                      <div class="mock-tile">Display</div>
+                      <div class="mock-tile">Send</div>
+                    </div>
+                  </div>
+
+                  <!-- Overlay 2: Translucent Docked Keyboard -->
+                  <div class="mock-overlay" data-overlay="keyboard">
+                    <div class="mock-kb-wrap" id="demo-kb-wrap">
+                      <div class="mock-kb-row">
+                        <div class="mock-key">Esc</div>
+                        <div class="mock-key">Tab</div>
+                        <div class="mock-key">⌃</div>
+                        <div class="mock-key">⌥</div>
+                        <div class="mock-key">⌘</div>
+                        <div class="mock-key">←</div>
+                        <div class="mock-key">→</div>
+                      </div>
+                      <div class="mock-kb-row">
+                        <div class="mock-key">Q</div><div class="mock-key">W</div><div class="mock-key">E</div><div class="mock-key">R</div><div class="mock-key">T</div><div class="mock-key">Y</div><div class="mock-key">U</div><div class="mock-key">I</div><div class="mock-key">O</div><div class="mock-key">P</div>
+                      </div>
+                      <div class="mock-kb-row">
+                        <div class="mock-key">A</div><div class="mock-key">S</div><div class="mock-key">D</div><div class="mock-key">F</div><div class="mock-key">G</div><div class="mock-key">H</div><div class="mock-key">J</div><div class="mock-key">K</div><div class="mock-key">L</div>
+                      </div>
+                      <div class="mock-kb-row">
+                        <div class="mock-key wide">⇧</div><div class="mock-key">Z</div><div class="mock-key">X</div><div class="mock-key">C</div><div class="mock-key">V</div><div class="mock-key">B</div><div class="mock-key">N</div><div class="mock-key">M</div><div class="mock-key wide">⌫</div>
+                      </div>
+                      <div class="mock-kb-row">
+                        <div class="mock-key wide">中/En</div>
+                        <div class="mock-key space">Space</div>
+                        <div class="mock-key wide">⏎</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Overlay 3: Foldable Laptop Mode -->
+                  <div class="mock-overlay" data-overlay="fold">
+                    <div class="mock-hinge" aria-hidden="true"></div>
+                    <div class="mock-trackpad-half">
+                      <div class="mock-pad-surface">MULTI-TOUCH TRACKPAD</div>
+                      <div class="mock-pad-btns">
+                        <div class="mock-pad-btn">Left Click</div>
+                        <div class="mock-pad-btn">Right Click</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Overlay 4: PiP + Hold to Speak -->
+                  <div class="mock-overlay" data-overlay="pip">
+                    <div class="mock-home-bg">
+                      <div class="mock-app-grid">
+                        <div class="mock-app-sq"></div><div class="mock-app-sq"></div><div class="mock-app-sq"></div><div class="mock-app-sq"></div>
+                        <div class="mock-app-sq"></div><div class="mock-app-sq"></div><div class="mock-app-sq"></div><div class="mock-app-sq"></div>
+                        <div class="mock-app-sq"></div><div class="mock-app-sq"></div><div class="mock-app-sq"></div><div class="mock-app-sq"></div>
+                      </div>
+                    </div>
+                    <div class="mock-pip-window">
+                      <span class="mock-pip-tag">● LIVE PiP</span>
+                      <div class="mock-code" style="font-size:8.5px;">
+                        <div><span class="str">✓</span> Task running...</div>
+                        <div>Audio active</div>
+                      </div>
+                    </div>
+                    <div class="mock-voice-pill">
+                      <span>🎙</span>
+                      <span data-lang="en">Hold to Speak · Release to Type</span>
+                      <span data-lang="zh-Hans">按住说话 · 松开即打字</span>
+                      <span data-lang="zh-Hant">按住說話 · 放開即打字</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-copy">
+              <!-- Copy 1: Dedicated Display -->
+              <div class="stage-copy-panel" data-panel="display">
+                <span class="stage-kicker">
+                  <span data-lang="en">01 · Edge-to-Edge Clarity</span>
+                  <span data-lang="zh-Hans">01 · 铺满屏幕的高清视野</span>
+                  <span data-lang="zh-Hant">01 · 滿版高解析視野</span>
+                </span>
+                <h2>
+                  <span data-lang="en">A display sized for your device — zero black bars.</span>
+                  <span data-lang="zh-Hans">按你的设备比例呈现，满屏无黑边。</span>
+                  <span data-lang="zh-Hant">依你的裝置比例呈現，滿版無黑邊。</span>
+                </h2>
+                <p>
+                  <span data-lang="en">Your remote desktop matches your screen's exact aspect ratio and Retina density, automatically reflowing as you rotate or unfold. A discreet edge handle keeps controls one tap away without cluttering your workspace.</span>
+                  <span data-lang="zh-Hans">连上后自动匹配手机或平板的屏幕比例与高清像素密度，横竖屏切换与折叠展开无缝跟随。极简侧边小把手与底部控制面板随呼随用，绝不遮挡正文视线。</span>
+                  <span data-lang="zh-Hant">連線後自動符合手機或平板的螢幕比例與高解析像素密度，橫直螢幕切換與折疊展開無縫跟隨。極簡側邊小把手與底部控制面板隨叫隨用，絕不遮擋視線。</span>
+                </p>
+                <ul class="stage-points">
+                  <li>
+                    <span data-lang="en">Native-sharp text with selectable display scaling presets</span>
+                    <span data-lang="zh-Hans">文字锐利清晰，支持多档显示大小与清晰度即时切换</span>
+                    <span data-lang="zh-Hant">文字銳利清晰，支援多檔顯示大小與清晰度即時切換</span>
+                  </li>
+                  <li>
+                    <span data-lang="en">Instant switching across multiple displays</span>
+                    <span data-lang="zh-Hans">一键切换多台显示器与当前活跃桌面</span>
+                    <span data-lang="zh-Hant">一鍵切換多台顯示器與目前桌面</span>
+                  </li>
+                  <li>
+                    <span data-lang="en">120Hz smooth rendering with adaptive bitrate</span>
+                    <span data-lang="zh-Hans">最高 120Hz 顺滑渲染，按网络波动智能调节码率</span>
+                    <span data-lang="zh-Hant">最高 120Hz 順滑渲染，依網路波動智慧調節位元率</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Copy 2: Translucent Keyboard -->
+              <div class="stage-copy-panel" data-panel="keyboard" style="display:none;">
+                <span class="stage-kicker">
+                  <span data-lang="en">02 · Real Desktop Typing</span>
+                  <span data-lang="zh-Hans">02 · 全功能半透明桌面键盘</span>
+                  <span data-lang="zh-Hant">02 · 全功能半透明桌面鍵盤</span>
+                </span>
+                <h2>
+                  <span data-lang="en">Full shortcuts, native input, adjustable transparency.</span>
+                  <span data-lang="zh-Hans">完整快捷键与原生输入，透过键帽看见桌面。</span>
+                  <span data-lang="zh-Hant">完整快速鍵與原生輸入，透過鍵帽看見桌面。</span>
+                </h2>
+                <p>
+                  <span data-lang="en">Switch freely between the system keyboard and Yesman's docked desktop keyboard with sticky ⌘ ⌥ ⌃ ⇧ modifiers, arrows, Esc, Tab, F1–F12, and custom phrases. Try adjusting the transparency slider below.</span>
+                  <span data-lang="zh-Hans">在系统键盘与常驻桌面全键盘间一键切换，完整配备单次/双击锁定的 ⌘ ⌥ ⌃ ⇧ 修饰键、方向键、Esc、F 键与常用短语；支持半透明磨砂显示，拖动下方滑块可实时体验。</span>
+                  <span data-lang="zh-Hant">在系統鍵盤與常駐桌面全鍵盤間一鍵切換，完整配備單次/雙擊鎖定的 ⌘ ⌥ ⌃ ⇧ 修飾鍵、方向鍵、Esc、F 鍵與常用片語；支援半透明磨砂顯示，拖動下方滑桿可即時體驗。</span>
+                </p>
+                <ul class="stage-points">
+                  <li>
+                    <span data-lang="en">Direct desktop keycodes for reliable coding &amp; terminal shortcuts</span>
+                    <span data-lang="zh-Hans">直发桌面键码，写代码、敲终端与组合快捷键零偏差</span>
+                    <span data-lang="zh-Hant">直發桌面鍵碼，寫程式、敲終端機與組合快速鍵零偏差</span>
+                  </li>
+                  <li>
+                    <span data-lang="en">Customizable top shortcut bar &amp; hardware keyboard pass-through</span>
+                    <span data-lang="zh-Hans">支持自定义键盘快捷栏与外接实体键盘直通</span>
+                    <span data-lang="zh-Hant">支援自訂鍵盤快速列與外接實體鍵盤直通</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Copy 3: Foldable Laptop Mode -->
+              <div class="stage-copy-panel" data-panel="fold" style="display:none;">
+                <span class="stage-kicker">
+                  <span data-lang="en">03 · Built for Foldables</span>
+                  <span data-lang="zh-Hans">03 · 折叠屏专属形态</span>
+                  <span data-lang="zh-Hant">03 · 折疊螢幕專屬形態</span>
+                </span>
+                <h2>
+                  <span data-lang="en">Half-open your foldable into a pocket laptop.</span>
+                  <span data-lang="zh-Hans">半开立起，秒变口袋里的迷你笔记本。</span>
+                  <span data-lang="zh-Hant">半開立起，秒變口袋裡的迷你筆電。</span>
+                </h2>
+                <p>
+                  <span data-lang="en">Laptop Mode aligns right along the hinge: your sharp remote screen sits on the top half while the bottom half becomes a precision multi-touch trackpad with left/right buttons, momentum scrolling, and drag lock.</span>
+                  <span data-lang="zh-Hans">笔记本模式沿折叠屏铰链精准上下分屏：上半屏专注显示高清桌面，下半屏自动变为带左右键的多点触控板，支持双指惯性滚动、捏合缩放与长按拖拽。</span>
+                  <span data-lang="zh-Hant">筆電模式沿折疊螢幕鉸鏈精準上下分割：上半部專注顯示高解析桌面，下半部自動變為附左右鍵的多點觸控板，支援雙指慣性捲動、捏合縮放與長按拖曳。</span>
+                </p>
+                <ul class="stage-points">
+                  <li>
+                    <span data-lang="en">Automatic hinge posture detection when unfolding or flexing</span>
+                    <span data-lang="zh-Hans">展开、合上、半开姿态自动跟随，会话不中断</span>
+                    <span data-lang="zh-Hant">展開、闔上、半開姿態自動跟隨，工作階段不中斷</span>
+                  </li>
+                  <li>
+                    <span data-lang="en">Also available on standard phones &amp; tablets anytime</span>
+                    <span data-lang="zh-Hans">普通手机与平板同样可在控制面板一键开启下方触控板</span>
+                    <span data-lang="zh-Hant">一般手機與平板同樣可在控制面板一鍵開啟下方觸控板</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Copy 4: PiP & Voice -->
+              <div class="stage-copy-panel" data-panel="pip" style="display:none;">
+                <span class="stage-kicker">
+                  <span data-lang="en">04 · Multitask Hands-Free</span>
+                  <span data-lang="zh-Hans">04 · 边忙别的边盯着电脑</span>
+                  <span data-lang="zh-Hant">04 · 邊忙別的邊盯著電腦</span>
+                </span>
+                <h2>
+                  <span data-lang="en">Keep an eye on builds &amp; agents in Picture-in-Picture.</span>
+                  <span data-lang="zh-Hans">切回其他 App 自动小窗，按住说话直接上屏。</span>
+                  <span data-lang="zh-Hant">切回其他 App 自動小窗，按住說話直接上屏。</span>
+                </h2>
+                <p>
+                  <span data-lang="en">Leave Yesman to reply to a message and your desktop shrinks into a live Picture-in-Picture window with continuous audio. When you need to send instructions fast, hold the voice button and release to type straight into your computer.</span>
+                  <span data-lang="zh-Hans">切去回消息或看网页时，电脑画面自动缩成悬浮画中画继续播放声音与实时进度（看编译、盯 AI 任务超省心）；需要快速下指令时，左下角按住说话松开即输入。</span>
+                  <span data-lang="zh-Hant">切去回訊息或看網頁時，電腦畫面自動縮成懸浮子母畫面繼續播放聲音與即時進度（看編譯、盯 AI 任務超省心）；需要快速下指令時，左下角按住說話放開即輸入。</span>
+                </p>
+                <ul class="stage-points">
+                  <li>
+                    <span data-lang="en">Auto-collapses PiP cleanly the instant you return to Yesman</span>
+                    <span data-lang="zh-Hans">回到 App 自动无缝收起小窗，横竖屏比例实时贴合</span>
+                    <span data-lang="zh-Hant">回到 App 自動無縫收起小窗，橫直螢幕比例即時貼合</span>
+                  </li>
+                  <li>
+                    <span data-lang="en">Hold-to-speak with swipe-up cancel, plus continuous dictation</span>
+                    <span data-lang="zh-Hans">支持按住说话上滑取消，也保留连续听写模式</span>
+                    <span data-lang="zh-Hant">支援按住說話上滑取消，也保留連續聽寫模式</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="opacity-demo-ctrl" id="kb-opacity-ctrl">
+                <label for="kb-opacity-slider">
+                  <span>
+                    <em style="font-style:normal" data-lang="en">Keyboard Transparency Preview</em>
+                    <em style="font-style:normal" data-lang="zh-Hans">键盘背景透明度体验</em>
+                    <em style="font-style:normal" data-lang="zh-Hant">鍵盤背景透明度體驗</em>
+                  </span>
+                  <span id="kb-opacity-val">62%</span>
+                </label>
+                <input id="kb-opacity-slider" type="range" min="25" max="95" value="62">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Bento -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>
+            <span data-lang="en">Engineered for daily work, not just emergencies.</span>
+            <span data-lang="zh-Hans">不是应急工具，而是顺手到想天天用的远程桌面。</span>
+            <span data-lang="zh-Hant">不是應急工具，而是順手到想天天用的遠端桌面。</span>
+          </h2>
+          <p>
+            <span data-lang="en">Every detail — from hardware video acceleration to one-tap clipboard sync — is tuned to feel local.</span>
+            <span data-lang="zh-Hans">从硬件加速低延迟画面到剪贴板、文件与断网自动重连，每一处交互都按日常主力打磨。</span>
+            <span data-lang="zh-Hant">從硬體加速低延遲畫面到剪貼簿、檔案與斷網自動重連，每一處互動都按日常主力打磨。</span>
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>
+              <span data-lang="en">Hardware-Accelerated &amp; Adaptive</span>
+              <span data-lang="zh-Hans">硬件加速 · 自适应画质</span>
+              <span data-lang="zh-Hant">硬體加速 · 智慧自適應畫質</span>
+            </h3>
+            <p>
+              <span data-lang="en">Zero-buffer latest-frame rendering keeps pointer movement and scrolling crisp. Dynamically adjusts bitrate and recovery on cellular or spotty Wi-Fi without smearing.</span>
+              <span data-lang="zh-Hans">最新帧优先渲染、无多余缓冲，弱网下智能调节码率与纠错，切网断线自动无缝续接。</span>
+              <span data-lang="zh-Hant">最新影格優先渲染、無多餘緩衝，弱網下智慧調節位元率與容錯，切換網路斷線自動無縫續接。</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>
+              <span data-lang="en">Private &amp; Direct by Architecture</span>
+              <span data-lang="zh-Hans">纯端到端直连 · 绝不经中转</span>
+              <span data-lang="zh-Hant">純端對端直連 · 絕不經中繼</span>
+            </h3>
+            <p>
+              <span data-lang="en">Your screen, audio, keystrokes, and files stay strictly between your own devices over your private or local network. No cloud accounts, no third-party relay servers.</span>
+              <span data-lang="zh-Hans">画面、声音、键盘输入与剪贴板只在你自己的设备之间加密直传，没有云端账号体系，不经过任何我们运营的服务器。</span>
+              <span data-lang="zh-Hant">畫面、聲音、鍵盤輸入與剪貼簿只在你自己的裝置之間加密直傳，沒有雲端帳號體系，不經過任何我們營運的伺服器。</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+            </div>
+            <h3>
+              <span data-lang="en">Precision Touch, Trackpad &amp; Peripherals</span>
+              <span data-lang="zh-Hans">双操控模式 · 外设全兼容</span>
+              <span data-lang="zh-Hant">雙操控模式 · 外設全相容</span>
+            </h3>
+            <p>
+              <span data-lang="en">Choose silky trackpad mode with inertial two-finger scroll and long-press drag, or direct tap control. Full external mouse, trackpad, and hardware keyboard support included.</span>
+              <span data-lang="zh-Hans">自由切换触控板模式（带加速曲线、惯性滚动、长按拖拽与本地零延迟光标）或直接点按；完整支持平板外接键鼠。</span>
+              <span data-lang="zh-Hant">自由切換觸控板模式（附加速曲線、慣性捲動、長按拖曳與本機零延遲游標）或直接點按；完整支援平板外接鍵鼠。</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </div>
+            <h3>
+              <span data-lang="en">Audio, Clipboard &amp; File Drop</span>
+              <span data-lang="zh-Hans">声音、剪贴板与文件互传</span>
+              <span data-lang="zh-Hant">聲音、剪貼簿與檔案互傳</span>
+            </h3>
+            <p>
+              <span data-lang="en">Stream desktop audio smoothly even in background PiP. Paste phone clipboard text in one tap, and send photos or documents directly to your computer's Downloads folder.</span>
+              <span data-lang="zh-Hans">实时串流电脑系统声音（后台画中画亦不断音）；手机复制文字一键粘贴上屏，照片与文件直传电脑「下载」目录。</span>
+              <span data-lang="zh-Hant">即時串流電腦系統聲音（背景子母畫面亦不斷音）；手機複製文字一鍵貼上，相片與檔案直傳電腦「下載」資料夾。</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            </div>
+            <h3>
+              <span data-lang="en">Remote Wake &amp; Lock-Screen Unlock</span>
+              <span data-lang="zh-Hans">休眠唤醒与锁屏加密解锁</span>
+              <span data-lang="zh-Hant">休眠喚醒與鎖定螢幕加密解鎖</span>
+            </h3>
+            <p>
+              <span data-lang="en">If your computer sleeps or locks while you're away, Yesman wakes the display automatically and lets you securely unlock it right from your phone.</span>
+              <span data-lang="zh-Hans">电脑息屏或锁屏也不用跑回桌边：连上自动唤醒显示器，支持在手机端加密输入密码解锁并快速恢复工作画面。</span>
+              <span data-lang="zh-Hant">電腦休眠或鎖定也不用跑回桌邊：連線自動喚醒顯示器，支援在手機端加密輸入密碼解鎖並快速恢復工作畫面。</span>
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>
+              <span data-lang="en">Live Telemetry &amp; Zero Bloat</span>
+              <span data-lang="zh-Hans">实时性能浮窗 · 极简克制</span>
+              <span data-lang="zh-Hant">即時效能浮窗 · 極簡克制</span>
+            </h3>
+            <p>
+              <span data-lang="en">Toggle a compact overlay showing live FPS, latency, bitrate, and connection path whenever you want insight — with zero ads, analytics, or background trackers.</span>
+              <span data-lang="zh-Hans">内置实时帧率、端到端时延、码率与直连状态浮窗，透明可控；绝无广告、统计埋点与多余冗余服务。</span>
+              <span data-lang="zh-Hant">內建即時影格率、端對端延遲、位元率與直連狀態浮窗，透明可控；絕無廣告、統計追蹤與多餘冗餘服務。</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Quick Start -->
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-head">
+          <h2>
+            <span data-lang="en">Ready in under a minute.</span>
+            <span data-lang="zh-Hans">一分钟完成配对，立刻开控。</span>
+            <span data-lang="zh-Hant">一分鐘完成配對，立刻開控。</span>
+          </h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>
+              <span data-lang="en">Enable on your computer</span>
+              <span data-lang="zh-Hans">在电脑上准备就绪</span>
+              <span data-lang="zh-Hant">在電腦上準備就緒</span>
+            </h3>
+            <p>
+              <span data-lang="en">Install Yesman on your computer and turn on remote access, or enable built-in Screen Sharing on your local or private network.</span>
+              <span data-lang="zh-Hans">在电脑安装并打开 Yesman 开启「允许远程连接」（按指引授予所需系统权限），或在同一私有/局域网下做好连接准备。</span>
+              <span data-lang="zh-Hant">在電腦安裝並開啟 Yesman 啟用「允許遠端連線」（依指引授予所需系統權限），或在同一私有/區域網路下做好連線準備。</span>
+            </p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>
+              <span data-lang="en">Scan or discover automatically</span>
+              <span data-lang="zh-Hans">扫码或自动发现主机</span>
+              <span data-lang="zh-Hant">掃碼或自動探索主機</span>
+            </h3>
+            <p>
+              <span data-lang="en">Open Yesman on your phone or tablet, scan the QR code shown on your computer, or enter its local / private network address.</span>
+              <span data-lang="zh-Hans">在手机或平板打开 Yesman，扫描电脑端菜单栏二维码，或直接输入局域网 / 私有网络地址添加主机。</span>
+              <span data-lang="zh-Hant">在手機或平板開啟 Yesman，掃描電腦端選單列 QR Code，或直接輸入區域網路 / 私有網路位址新增主機。</span>
+            </p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>
+              <span data-lang="en">Approve once, tap to connect</span>
+              <span data-lang="zh-Hans">首次确认，此后一键直连</span>
+              <span data-lang="zh-Hant">首次確認，此後一鍵直連</span>
+            </h3>
+            <p>
+              <span data-lang="en">Approve the first pairing request on your computer. Credentials stay encrypted in your device's system Keychain for instant future access.</span>
+              <span data-lang="zh-Hans">首次连接时在电脑端点击「允许」，配对密钥安全保存在本机系统钥匙串中，之后随时一键直连。</span>
+              <span data-lang="zh-Hant">首次連線時在電腦端點擊「允許」，配對金鑰安全儲存在本機系統鑰匙圈中，之後隨時一鍵直連。</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Download Band -->
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="trust-band">
+          <div>
+            <h2>
+              <span data-lang="en">Your screen belongs only to you.</span>
+              <span data-lang="zh-Hans">你的屏幕，只属于你自己。</span>
+              <span data-lang="zh-Hant">你的螢幕，只屬於你自己。</span>
+            </h2>
+            <p>
+              <span data-lang="en">Yesman collects zero personal data, embeds zero analytics SDKs, and routes nothing through third-party cloud relays. Start controlling your computer in seconds.</span>
+              <span data-lang="zh-Hans">Yesman 不收集任何个人数据，无广告、无第三方统计与崩溃上报，所有画面与输入仅在你的设备间点对点加密传输。</span>
+              <span data-lang="zh-Hant">Yesman 不收集任何個人資料，無廣告、無第三方統計與當機回報，所有畫面與輸入僅在你的裝置間點對點加密傳輸。</span>
+            </p>
+          </div>
+          <div class="trust-actions">
+            <a class="btn btn-light" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+              <span data-lang="en">Get on App Store</span>
+              <span data-lang="zh-Hans">前往 App Store</span>
+              <span data-lang="zh-Hant">前往 App Store</span>
+            </a>
+            <a class="btn btn-ghost-dark" href="support.html">
+              <span data-lang="en">Support &amp; FAQ</span>
+              <span data-lang="zh-Hans">下载与常见问题</span>
+              <span data-lang="zh-Hant">下載與常見問題</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Yesman. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="support.html">
+          <span data-lang="en">Support</span>
+          <span data-lang="zh-Hans">技术支持</span>
+          <span data-lang="zh-Hant">技術支援</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh-Hans">隐私政策</span>
+          <span data-lang="zh-Hant">隱私政策</span>
+        </a>
+        <a href="https://github.com/caspianchan31/yesman-site/releases" target="_blank" rel="noopener">
+          <span data-lang="en">All Releases</span>
+          <span data-lang="zh-Hans">历史版本</span>
+          <span data-lang="zh-Hant">歷史版本</span>
+        </a>
+        <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">
+          <span data-lang="en">Feedback</span>
+          <span data-lang="zh-Hans">问题反馈</span>
+          <span data-lang="zh-Hant">問題回饋</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

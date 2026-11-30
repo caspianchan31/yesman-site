@@ -1,21 +1,241 @@
 <!doctype html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yesman 技术支持 / Support</title>
-<style>body{margin:0;background:#fafafa;color:#1d1d1f;font:16px/1.65 -apple-system,"PingFang SC",sans-serif}main{max-width:720px;margin:0 auto;padding:40px 20px}h1{font-size:28px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 8px}a{color:#2f6bff}.dl{display:inline-block;margin:6px 0 4px;padding:12px 22px;border-radius:12px;background:#2f6bff;color:#fff;text-decoration:none;font-weight:600}.muted{color:#6e6e73;font-size:14px}hr{border:0;border-top:1px solid #e5e5ea;margin:36px 0}</style>
-</head><body><main>
-<h1>Yesman 技术支持</h1>
-<h2>下载 Mac 版</h2>
-<p><a class="dl" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.0.16.dmg">下载 Yesman for Mac</a><br><span class="muted">需要 macOS 14 或更新 · 已经过 Apple 签名与公证 · <a href="https://github.com/caspianchan31/yesman-site/releases">所有版本</a></span></p>
-<h2>开始使用</h2>
-<p>1. 在 Mac 上安装并打开 Yesman，在菜单栏中开启「允许远程连接」，并按提示授予「屏幕录制」和「辅助功能」权限。<br>2. 让 Mac 和 iPhone / iPad 登录同一个 Tailscale 账号（或连接同一局域网并在 Mac 端开启局域网直连）。<br>3. 在 iPhone / iPad 上打开 Yesman，扫描 Mac 上显示的二维码或输入地址添加主机，首次连接时在 Mac 上点「允许」。</p>
-<h2>常见问题</h2>
-<p><b>连不上？</b>确认两台设备都在线，Mac 端已开启远程连接，且手机已允许 Yesman 访问本地网络（设置 › 隐私与安全性 › 本地网络）。<br><b>画面模糊？</b>在控制条的设置菜单里把画质切到「极清」。<br><b>无法输入中文？</b>使用常驻 Mac 键盘，点「中/英」切换 Mac 的输入法。</p>
-<h2>联系我们</h2>
-<p>请在 <a href="https://github.com/caspianchan31/yesman-site/issues">这里提交问题</a>，我们会尽快回复。</p>
-<p><a href="privacy.html">隐私政策</a></p>
-<hr>
-<h1>Yesman Support</h1>
-<p><a class="dl" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.0.16.dmg">Download Yesman for Mac</a><br><span class="muted">Requires macOS 14 or later · Signed and notarized by Apple</span></p>
-<p>Install Yesman on your Mac and turn on “Allow Remote Connections”, granting Screen Recording and Accessibility. Sign both devices in to the same Tailscale account (or join the same local network and enable LAN access on the Mac). On iPhone or iPad, scan the QR code shown on the Mac or enter its address, then approve the first connection on the Mac.</p>
-<p>Questions or problems? <a href="https://github.com/caspianchan31/yesman-site/issues">Open an issue here</a>. See also our <a href="privacy.html">privacy policy</a>.</p>
-</main></body></html>
+<html lang="zh-Hans" data-active-lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yesman 技术支持与下载 / Support &amp; Downloads</title>
+  <meta name="description" content="Download Yesman, view setup instructions, and browse frequently asked questions.">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a class="brand" href="./">
+        <img src="assets/icon-192.png" alt="Yesman">
+        <span>Yesman</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">
+          <span data-lang="en">Home</span>
+          <span data-lang="zh-Hans">首页</span>
+          <span data-lang="zh-Hant">首頁</span>
+        </a>
+        <a href="support.html" aria-current="page">
+          <span data-lang="en">Support &amp; Downloads</span>
+          <span data-lang="zh-Hans">下载与支持</span>
+          <span data-lang="zh-Hant">下載與支援</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="zh-Hans">隐私政策</span>
+          <span data-lang="zh-Hant">隱私政策</span>
+        </a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-set-lang="en">EN</button>
+          <button class="lang-btn" type="button" data-set-lang="zh-Hans">简</button>
+          <button class="lang-btn" type="button" data-set-lang="zh-Hant">繁</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container-narrow">
+      <h1>
+        <span data-lang="en">Support &amp; Downloads</span>
+        <span data-lang="zh-Hans">下载与技术支持</span>
+        <span data-lang="zh-Hant">下載與技術支援</span>
+      </h1>
+      <p>
+        <span data-lang="en">Get the latest builds, follow the 3-step setup guide, or quickly search common questions.</span>
+        <span data-lang="zh-Hans">获取最新版安装包、查看快速上手指南，或按关键词检索常见问题。</span>
+        <span data-lang="zh-Hant">取得最新版安裝檔、查看快速上手指南，或依關鍵字搜尋常見問題。</span>
+      </p>
+    </div>
+  </section>
+
+  <main class="container-narrow" style="padding-bottom: 48px;">
+    <div class="dl-cards">
+      <div class="dl-card">
+        <div>
+          <h2>
+            <span data-lang="en">Yesman for Mac</span>
+            <span data-lang="zh-Hans">Yesman Mac 桌面端</span>
+            <span data-lang="zh-Hant">Yesman Mac 桌面端</span>
+          </h2>
+          <p>
+            <span data-lang="en">Requires macOS 14 or later. Signed and notarized by Apple.</span>
+            <span data-lang="zh-Hans">需要 macOS 14 或更新版本 · 已经过 Apple 正式签名与公证。</span>
+            <span data-lang="zh-Hant">需要 macOS 14 或更新版本 · 已經過 Apple 正式簽署與公證。</span>
+          </p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.0.16.dmg">
+            <span data-lang="en">Download Yesman for Mac</span>
+            <span data-lang="zh-Hans">下载 Yesman for Mac</span>
+            <span data-lang="zh-Hant">下載 Yesman for Mac</span>
+          </a>
+          <div class="dl-meta">
+            <a href="https://github.com/caspianchan31/yesman-site/releases" target="_blank" rel="noopener">
+              <span data-lang="en">View all versions &amp; release notes →</span>
+              <span data-lang="zh-Hans">查看全部历史版本与更新日志 →</span>
+              <span data-lang="zh-Hant">檢視全部歷史版本與更新日誌 →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dl-card">
+        <div>
+          <h2>
+            <span data-lang="en">Yesman Mobile &amp; Tablet</span>
+            <span data-lang="zh-Hans">Yesman 手机与平板端</span>
+            <span data-lang="zh-Hant">Yesman 手機與平板端</span>
+          </h2>
+          <p>
+            <span data-lang="en">Available free on the App Store for phone, tablet, and foldable devices.</span>
+            <span data-lang="zh-Hans">免费上架 App Store，完整适配手机、平板与折叠屏设备。</span>
+            <span data-lang="zh-Hant">免費上架 App Store，完整適配手機、平板與折疊螢幕裝置。</span>
+          </p>
+        </div>
+        <div>
+          <a class="btn btn-secondary" href="https://apps.apple.com/app/id6836645485" target="_blank" rel="noopener">
+            <span data-lang="en">Open in App Store</span>
+            <span data-lang="zh-Hans">前往 App Store 下载</span>
+            <span data-lang="zh-Hant">前往 App Store 下載</span>
+          </a>
+          <div class="dl-meta">
+            <span data-lang="en">No ads · No accounts · Zero data collected</span>
+            <span data-lang="zh-Hans">无广告 · 无需账号 · 零数据收集</span>
+            <span data-lang="zh-Hant">無廣告 · 無需帳號 · 零資料收集</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="prose-card" style="margin-top: 0;">
+      <h2>
+        <span data-lang="en">Quick Start</span>
+        <span data-lang="zh-Hans">三步开始使用</span>
+        <span data-lang="zh-Hant">三步開始使用</span>
+      </h2>
+      <p>
+        <span data-lang="en"><strong>1. Prepare your computer:</strong> Install and open Yesman on your Mac, turn on “Allow Remote Connections” from the menu bar, and grant Screen Recording and Accessibility permissions when prompted.</span>
+        <span data-lang="zh-Hans"><strong>1. 配置电脑端：</strong>在 Mac 上安装并打开 Yesman，在菜单栏中开启「允许远程连接」，按引导授予「屏幕录制」与「辅助功能」权限。</span>
+        <span data-lang="zh-Hant"><strong>1. 設定電腦端：</strong>在 Mac 上安裝並開啟 Yesman，在選單列中開啟「允許遠端連線」，依引導授予「螢幕錄製」與「輔助使用」權限。</span>
+      </p>
+      <p>
+        <span data-lang="en"><strong>2. Join the same network:</strong> Connect both devices to your private network or the same local Wi-Fi (enable LAN access on the Mac for local connections).</span>
+        <span data-lang="zh-Hans"><strong>2. 确保网络互通：</strong>让电脑与手机/平板位于同一个私有网络或同一局域网（局域网直连请在 Mac 端设置中开启局域网访问）。</span>
+        <span data-lang="zh-Hant"><strong>2. 確保網路互通：</strong>讓電腦與手機/平板位於同一個私有網路或同一區域網路（區網直連請在 Mac 端設定中開啟區網存取）。</span>
+      </p>
+      <p>
+        <span data-lang="en"><strong>3. Pair once &amp; control:</strong> Open Yesman on your mobile device, scan the QR code shown on your Mac or enter its address, and click “Allow” on your Mac to complete pairing.</span>
+        <span data-lang="zh-Hans"><strong>3. 首次扫码配对：</strong>在手机或平板打开 Yesman，扫描电脑端显示的二维码或输入主机地址，首次连接时在 Mac 上点击「允许」即可。</span>
+        <span data-lang="zh-Hant"><strong>3. 首次掃碼配對：</strong>在手機或平板開啟 Yesman，掃描電腦端顯示的 QR Code 或輸入主機位址，首次連線時在 Mac 上點擊「允許」即可。</span>
+      </p>
+    </section>
+
+    <section style="margin-top: 36px;">
+      <h2 style="font-size: 24px; letter-spacing: -0.02em; margin: 0 0 14px;">
+        <span data-lang="en">Frequently Asked Questions</span>
+        <span data-lang="zh-Hans">常见问题</span>
+        <span data-lang="zh-Hant">常見問題</span>
+      </h2>
+      <input
+        id="faq-search"
+        class="faq-search"
+        type="search"
+        placeholder="搜索问题，如：连不上、模糊、中文、声音、权限…"
+        data-placeholder-en="Search FAQ (e.g. connection, sharp, keyboard, audio, permissions)…"
+        data-placeholder-zh-Hans="搜索问题，如：连不上、模糊、中文、声音、权限…"
+        data-placeholder-zh-Hant="搜尋問題，如：連不上、模糊、中文、聲音、權限…"
+      >
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>
+            <span data-lang="en">Can't connect to my computer?</span>
+            <span data-lang="zh-Hans">连不上电脑怎么办？</span>
+            <span data-lang="zh-Hant">連不上電腦怎麼辦？</span>
+          </summary>
+          <div class="faq-body">
+            <span data-lang="en">Verify both devices are online on the same private network or Wi-Fi, remote connections are enabled on the Mac, and Yesman is permitted under iOS Settings › Privacy &amp; Security › Local Network.</span>
+            <span data-lang="zh-Hans">请确认两台设备均在线且处于同一私有网络或局域网、Mac 端已开启远程连接，并在手机「系统设置 › 隐私与安全性 › 本地网络」中允许 Yesman 访问本地网络。</span>
+            <span data-lang="zh-Hant">請確認兩台裝置均在線且位於同一私有網路或區域網路、Mac 端已開啟遠端連線，並在手機「系統設定 › 隱私權與安全性 › 區域網路」中允許 Yesman 存取區域網路。</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-lang="en">Text looks small or slightly soft?</span>
+            <span data-lang="zh-Hans">觉得字太小或画面不够清晰？</span>
+            <span data-lang="zh-Hant">覺得字太小或畫面不夠清晰？</span>
+          </summary>
+          <div class="faq-body">
+            <span data-lang="en">Tap the side handle to open the control panel, set Quality to “Ultra Sharp”, or adjust “Display Size” to Larger — or enable Dedicated Display so your Mac renders at your phone's exact aspect ratio.</span>
+            <span data-lang="zh-Hans">点击屏幕侧边小把手打开底部控制面板：将清晰度切至「极清」，或调节「屏幕显示大小」为更大档位，也可在设置中开启「专属屏幕」让桌面按手机比例原生渲染。</span>
+            <span data-lang="zh-Hant">點擊螢幕側邊小把手開啟底部控制面板：將清晰度切至「極清」，或調整「螢幕顯示大小」為更大檔位，亦可在設定中開啟「專屬螢幕」讓桌面依手機比例原生渲染。</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-lang="en">How do I switch input methods or type Chinese smoothly?</span>
+            <span data-lang="zh-Hans">如何流畅输入中文或切换输入法？</span>
+            <span data-lang="zh-Hant">如何流暢輸入中文或切換輸入法？</span>
+          </summary>
+          <div class="faq-body">
+            <span data-lang="en">Use the system keyboard for native mobile input and dictation, or switch to the docked desktop keyboard and tap the language key (⌃Space) to type directly through your Mac's own input methods.</span>
+            <span data-lang="zh-Hans">可直接使用手机系统键盘输入与听写；也可切换至常驻桌面键盘，点击「中/英」键（对应 ⌃空格）直接调用 Mac 本身的输入法组字。</span>
+            <span data-lang="zh-Hant">可直接使用手機系統鍵盤輸入與聽寫；亦可切換至常駐桌面鍵盤，點擊「中/英」鍵（對應 ⌃空白鍵）直接呼叫 Mac 本身的輸入法組字。</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-lang="en">Does Picture-in-Picture keep desktop audio playing?</span>
+            <span data-lang="zh-Hans">切换其他 App 时画中画和声音会中断吗？</span>
+            <span data-lang="zh-Hant">切換其他 App 時子母畫面與聲音會中斷嗎？</span>
+          </summary>
+          <div class="faq-body">
+            <span data-lang="en">When Picture-in-Picture is enabled in Settings, switching away from Yesman automatically opens a live mini-window and keeps remote audio streaming seamlessly until you return or disconnect.</span>
+            <span data-lang="zh-Hans">在设置中开启「切到别的 App 时画中画」后，离开 Yesman 会自动弹出悬浮小窗并持续同步电脑声音，返回 App 时自动收起小窗，不会打断当前会话。</span>
+            <span data-lang="zh-Hant">在設定中開啟「切到別的 App 時子母畫面」後，離開 Yesman 會自動彈出懸浮小窗並持續同步電腦聲音，返回 App 時自動收起小窗，不會打斷工作階段。</span>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span data-lang="en">How do I report a bug or request a feature?</span>
+            <span data-lang="zh-Hans">如何联系我们、反馈问题或提建议？</span>
+            <span data-lang="zh-Hant">如何聯絡我們、回報問題或提建議？</span>
+          </summary>
+          <div class="faq-body">
+            <span data-lang="en">Please open an issue on <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> with your device model and OS version — we read and respond promptly.</span>
+            <span data-lang="zh-Hans">欢迎前往 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交反馈并附上设备型号与系统版本，我们会尽快回复。</span>
+            <span data-lang="zh-Hant">歡迎前往 <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a> 提交回饋並附上裝置型號與系統版本，我們會儘快回覆。</span>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Yesman. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="./">Home / 首页</a>
+        <a href="privacy.html">Privacy Policy / 隐私政策</a>
+        <a href="https://github.com/caspianchan31/yesman-site/issues" target="_blank" rel="noopener">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
