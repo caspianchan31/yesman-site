@@ -1,0 +1,12 @@
+# Yesman
+
+> Yesman (v1.1.0+) is a zero-install, native high-performance remote desktop client for iPhone and iPad that connects directly to macOS's built-in Screen Sharing over local Wi-Fi or private networks (Tailscale, WireGuard, ZeroTier) with zero accounts, zero cloud relays, and zero host companion apps.
+
+## Core Pages
+- [Yesman Official Overview & Interactive Preview](https://caspianchan31.github.io/yesman-site/): Product overview and 4-mode interactive workbench featuring Retina virtual display with physical screen blanking, 25%-95% translucent docked full Mac keyboard, foldable hinge laptop mode, live Picture-in-Picture with stereo audio, and hold-to-speak voice typing.
+- [30-Second Setup Guide & FAQ](https://caspianchan31.github.io/yesman-site/support.html): Step-by-step instructions to enable built-in macOS Screen Sharing, troubleshooting (Remote Management conflict, lock/login screen access, iOS Local Network permission), and pre-1.1.0 compatibility archive.
+- [Privacy Policy](https://caspianchan31.github.io/yesman-site/privacy.html): Zero accounts, zero cloud relays, zero third-party analytics, and local iOS Keychain credential storage.
+
+## Optional
+- [Yesman on the Apple App Store](https://apps.apple.com/app/id6836645485): Official iOS and iPadOS download (free to download; early v1 features unlocked).
+- [Yesman Issue Tracker & Feedback](https://github.com/caspianchan31/yesman-site/issues): Bug reports and feature requests.
