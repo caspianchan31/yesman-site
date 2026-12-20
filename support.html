@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f6f7f9">
   <title>Yesman: Setup Guide &amp; Support</title>
-  <meta name="description" content="Setup guide for built-in High-Performance Screen Sharing, frequently asked questions, and downloads for Yesman.">
+  <meta name="description" content="Setup guide for macOS Screen Sharing, Windows Remote Desktop, Mac virtual microphone (Yesman 1.3.0), FAQ, and downloads.">
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="canonical" href="https://caspianchan31.github.io/yesman-site/support.html">
@@ -49,10 +49,26 @@
       },
       {
         "@type": "Question",
+        "name": "How do I connect to a Windows PC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On a Windows 10/11 Pro or Enterprise PC, turn on Settings > System > Remote Desktop. In Yesman, tap +, choose Windows, enter the PC's IP address, and sign in with your Windows account. Confirm the PC's certificate fingerprint once on first connection—nothing needs to be installed on Windows."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does microphone passthrough work on Mac and Windows?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Microphone passthrough starts muted by default and never affects Bluetooth headphone quality until you turn it on from the control panel or top bar. On Windows, it works automatically with nothing installed. On Mac, install the free Apple-notarized Yesman for Mac 1.3.0, click Install Virtual Microphone in the menu bar (no Screen Recording permission required), select Yesman as your Mac input device, and click Allow & Remember once on your Mac."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Does Picture-in-Picture keep desktop audio playing in the background?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "When Picture-in-Picture is switched on in Settings, leaving Yesman opens a live mini-window and keeps synchronized audio streaming until you return or disconnect."
+          "text": "When Picture-in-Picture is active, leaving Yesman floats a live mini-window with continuous synchronized audio. When Picture-in-Picture is off, Yesman automatically releases your computer's screen a few seconds after you leave or lock your device and reconnects seamlessly when you return."
         }
       },
       {
@@ -152,9 +168,9 @@
         <span data-lang="zh-Hant">開啟指南與技術支援</span>
       </h1>
       <p>
-        <span data-lang="en">Switch on built-in Screen Sharing in 30 seconds with no computer-side companion app required, or browse answers and archived downloads below.</span>
-        <span data-lang="zh-Hans">30 秒开启系统自带「屏幕共享」即可直连，无需在电脑端安装软件；以下提供常见问题检索与历史兼容版下载。</span>
-        <span data-lang="zh-Hant">30 秒開啟系統內建「螢幕共享」即可直連，無需在電腦端安裝軟體；以下提供常見問題搜尋與歷史相容版下載。</span>
+        <span data-lang="en">Connect to macOS Screen Sharing or Windows Remote Desktop in 30 seconds with nothing installed for screen viewing, or download <span translate="no">Yesman</span> for Mac 1.3.0 for virtual microphone passthrough.</span>
+        <span data-lang="zh-Hans">30 秒开启 Mac「屏幕共享」或 Windows「远程桌面」即可直连画面，无需安装电脑端；如需在 Mac 上使用手机麦克风，可在下方免费下载 Mac 版 1.3.0。</span>
+        <span data-lang="zh-Hant">30 秒開啟 Mac「螢幕共享」或 Windows「遠端桌面」即可直連畫面，無需安裝電腦端；如需在 Mac 上使用手機麥克風，可在下方免費下載 Mac 版 1.3.0。</span>
       </p>
     </div>
   </section>
@@ -163,34 +179,42 @@
     <div class="wrap-narrow">
       <section class="doc-section" id="setup">
         <h2>
-          <span data-lang="en">30-Second Native Screen Sharing Setup</span>
-          <span data-lang="zh-Hans">30 秒开启系统级原生直连（推荐 · 免装电脑端）</span>
-          <span data-lang="zh-Hant">30 秒開啟系統級原生直連（推薦 · 免裝電腦端）</span>
+          <span data-lang="en">30-Second Setup (Mac &amp; Windows)</span>
+          <span data-lang="zh-Hans">30 秒快速开启（Mac 与 Windows 均免装看画面）</span>
+          <span data-lang="zh-Hant">30 秒快速開啟（Mac 與 Windows 皆免裝看畫面）</span>
         </h2>
 
         <ol class="guide-list">
           <li>
             <span class="guide-step-num tabular">Step 01</span>
             <p>
-              <span data-lang="en"><strong>Turn on Screen Sharing on your computer:</strong> Open <em>System Settings › General › Sharing</em> and switch on <strong>Screen Sharing</strong>. Click the info icon (ⓘ) and confirm your account is allowed. If <em>Remote Management</em> is active, turn it off first so Screen Sharing can be turned on.</span>
-              <span data-lang="zh-Hans"><strong>在电脑上打开「屏幕共享」：</strong>打开「系统设置 › 通用 › 共享」，开启<strong>「屏幕共享」</strong>，点击右侧 ⓘ 确认已允许当前账户访问。如果之前开启了「远程管理」，请先关闭远程管理再开启屏幕共享。</span>
-              <span data-lang="zh-Hant"><strong>在電腦上開啟「螢幕共享」：</strong>開啟「系統設定 › 一般 › 共享」，開啟<strong>「螢幕共享」</strong>，點擊右側 ⓘ 確認已允許目前帳號存取。若先前開啟了「遠端管理」，請先關閉遠端管理再開啟螢幕共享。</span>
+              <span data-lang="en"><strong>Turn on built-in sharing on your computer:</strong> On a <strong>Mac</strong>, open <em>System Settings › General › Sharing</em> and switch on <strong>Screen Sharing</strong> (turn off <em>Remote Management</em> first if active). On <strong>Windows 10/11 Pro or Enterprise</strong>, open <em>Settings › System › Remote Desktop</em> and switch it on.</span>
+              <span data-lang="zh-Hans"><strong>打开电脑系统自带开关：</strong>在 <strong>Mac</strong> 上打开「系统设置 › 通用 › 共享」，开启<strong>「屏幕共享」</strong>（如已开启「远程管理」请先关闭）。在 <strong>Windows 10/11 专业版或企业版</strong> 上打开「设置 › 系统 › 远程桌面」并开启。</span>
+              <span data-lang="zh-Hant"><strong>開啟電腦系統內建開關：</strong>在 <strong>Mac</strong> 上開啟「系統設定 › 一般 › 共享」，開啟<strong>「螢幕共享」</strong>（若已開啟「遠端管理」請先關閉）。在 <strong>Windows 10/11 專業版或企業版</strong> 上開啟「設定 › 系統 › 遠端桌面」並開啟。</span>
             </p>
           </li>
           <li>
             <span class="guide-step-num tabular">Step 02</span>
             <p>
-              <span data-lang="en"><strong>Connect over local Wi-Fi or your private network:</strong> Open <span translate="no">Yesman</span> on your mobile device. Computers on the same Wi-Fi appear automatically; when outside your local network, enter your computer's private network address.</span>
-              <span data-lang="zh-Hans"><strong>局域网自动发现或私有网络直连：</strong>打开手机或平板上的 <span translate="no">Yesman</span>，同一局域网下的电脑会自动出现；出门在外时，输入你私有网络中的主机地址即可端到端直连。</span>
-              <span data-lang="zh-Hant"><strong>區域網路自動探索或私有網路直連：</strong>開啟手機或平板上的 <span translate="no">Yesman</span>，同一區域網路下的電腦會自動出現；出門在外時，輸入你私有網路中的主機位址即可端對端直連。</span>
+              <span data-lang="en"><strong>Connect over local Wi-Fi or your private network:</strong> Open <span translate="no">Yesman</span> on your iPhone or iPad. Macs on the same Wi-Fi appear automatically; tap <strong>+</strong> to add a Windows PC or enter your computer's private network address when away from home.</span>
+              <span data-lang="zh-Hans"><strong>局域网自动发现或私有网络直连：</strong>打开手机或平板上的 <span translate="no">Yesman</span>，同一局域网下的 Mac 会自动出现；点击右上角 <strong>+</strong> 可添加 Windows 电脑，出门在外时填写私有网络地址即可端到端直连。</span>
+              <span data-lang="zh-Hant"><strong>區域網路自動探索或私有網路直連：</strong>開啟手機或平板上的 <span translate="no">Yesman</span>，同一區域網路下的 Mac 會自動出現；點擊右上角 <strong>+</strong> 可新增 Windows 電腦，出門在外時填寫私有網路位址即可端對端直連。</span>
             </p>
           </li>
           <li>
             <span class="guide-step-num tabular">Step 03</span>
             <p>
-              <span data-lang="en"><strong>Sign in with your computer account:</strong> Enter your computer username and password (saved strictly inside your device's encrypted system Keychain). High-Performance video, Retina virtual display, and stereo system audio activate automatically on Apple Silicon computers.</span>
-              <span data-lang="zh-Hans"><strong>登录系统账户：</strong>输入电脑登录用户名与密码（凭据仅加密存于手机系统钥匙串），Apple Silicon 电脑将自动启用原生高性能模式、Retina 虚拟显示器与系统声音。</span>
-              <span data-lang="zh-Hant"><strong>登入系統帳號：</strong>輸入電腦登入使用者名稱與密碼（憑證僅加密存於手機系統鑰匙圈），Apple Silicon 電腦將自動啟用原生高效能模式、Retina 虛擬顯示器與系統聲音。</span>
+              <span data-lang="en"><strong>Sign in once:</strong> Enter your computer's local username and password (saved strictly inside your device's encrypted system Keychain). On first connection to Windows, confirm the PC's certificate fingerprint once.</span>
+              <span data-lang="zh-Hans"><strong>登录系统账户：</strong>输入电脑本地用户名与密码（凭据仅加密存于设备系统钥匙串）。首次连接 Windows 电脑时核对并信任一次证书指纹，之后即可一键直连。</span>
+              <span data-lang="zh-Hant"><strong>登入系統帳號：</strong>輸入電腦本機使用者名稱與密碼（憑證僅加密存於裝置系統鑰匙圈）。首次連線 Windows 電腦時核對並信任一次憑證指紋，之後即可一鍵直連。</span>
+            </p>
+          </li>
+          <li>
+            <span class="guide-step-num tabular">Optional</span>
+            <p>
+              <span data-lang="en"><strong>Use your phone's microphone on a Mac:</strong> Screen viewing needs nothing installed. To speak into Mac apps using your phone's mic, install <a href="#downloads"><span translate="no">Yesman</span> for Mac 1.3.0</a>, click <strong>Install Virtual Microphone</strong> in the menu bar (no Screen Recording permission needed), pick <strong>Yesman 麦克风</strong> as your Mac's audio input, and approve once on first unmute. Windows microphone passthrough works automatically with zero extra software.</span>
+              <span data-lang="zh-Hans"><strong>可选 · 在 Mac 上使用手机麦克风：</strong>看画面无需安装任何软件；如果想把手机麦克风传给 Mac 用于会议或语音，安装下方 <a href="#downloads"><span translate="no">Yesman</span> Mac 版 1.3.0</a>，在顶部菜单栏点一下「安装虚拟麦克风」（无需录屏或辅助功能权限），在 Mac 应用里选择<strong>「Yesman 麦克风」</strong>，手机首次开麦时在 Mac 上点一次「允许并记住」即可。Windows 麦克风透传免装即用。</span>
+              <span data-lang="zh-Hant"><strong>選用 · 在 Mac 上使用手機麥克風：</strong>看畫面無需安裝任何軟體；如果想把手機麥克風傳給 Mac 用於會議或語音，安裝下方 <a href="#downloads"><span translate="no">Yesman</span> Mac 版 1.3.0</a>，在頂部選單列點一下「安裝虛擬麥克風」（無需錄影或輔助使用權限），在 Mac 應用裡選擇<strong>「Yesman 麥克風」</strong>，手機首次開麥時在 Mac 上點一次「允許並記住」即可。Windows 麥克風透傳免裝即用。</span>
             </p>
           </li>
         </ol>
@@ -213,10 +237,10 @@
             id="faq-search"
             class="faq-search"
             type="search"
-            placeholder="搜索问题，如：屏幕共享、连不上、虚拟屏、半透明键盘、中文、声音…"
-            data-placeholder-en="Type to filter (e.g. Screen Sharing, connection, virtual display, keyboard, audio)…"
-            data-placeholder-zh-Hans="搜索问题，如：屏幕共享、连不上、虚拟屏、半透明键盘、中文、声音…"
-            data-placeholder-zh-Hant="搜尋問題，如：螢幕共享、連不上、虛擬螢幕、半透明鍵盤、中文、聲音…"
+            placeholder="搜索问题，如：屏幕共享、Windows、麦克风、虚拟屏、键盘、画中画…"
+            data-placeholder-en="Type to filter (e.g. Screen Sharing, Windows, microphone, virtual display, keyboard)…"
+            data-placeholder-zh-Hans="搜索问题，如：屏幕共享、Windows、麦克风、虚拟屏、键盘、画中画…"
+            data-placeholder-zh-Hant="搜尋問題，如：螢幕共享、Windows、麥克風、虛擬螢幕、鍵盤、子母畫面…"
           >
         </div>
 
@@ -275,14 +299,40 @@
 
           <article class="faq-item">
             <h3>
+              <span data-lang="en">How do I connect to a Windows PC?</span>
+              <span data-lang="zh-Hans">如何连接 Windows 电脑？</span>
+              <span data-lang="zh-Hant">如何連線 Windows 電腦？</span>
+            </h3>
+            <p>
+              <span data-lang="en">On a Windows 10/11 Pro or Enterprise PC, turn on <strong>Settings › System › Remote Desktop</strong>. In <span translate="no">Yesman</span>, tap <strong>+</strong>, choose <strong>Windows</strong>, enter the PC's IP address, and sign in with your Windows account. Confirm the PC's certificate fingerprint once on first connection—nothing needs to be installed on Windows.</span>
+              <span data-lang="zh-Hans">在 Windows 10/11 专业版或企业版上开启「设置 › 系统 › 远程桌面」。在 <span translate="no">Yesman</span> 点右上角 <strong>+</strong> 选择 <strong>Windows</strong>，输入电脑地址与账号密码，首次连接确认并保存证书指纹即可，Windows 端无需安装任何软件。</span>
+              <span data-lang="zh-Hant">在 Windows 10/11 專業版或企業版上開啟「設定 › 系統 › 遠端桌面」。在 <span translate="no">Yesman</span> 點右上角 <strong>+</strong> 選擇 <strong>Windows</strong>，輸入電腦位址與帳號密碼，首次連線確認並儲存憑證指紋即可，Windows 端無需安裝任何軟體。</span>
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <span data-lang="en">How does microphone passthrough work on Mac and Windows?</span>
+              <span data-lang="zh-Hans">怎么把手机麦克风传给 Mac 或 Windows？</span>
+              <span data-lang="zh-Hant">怎麼把手機麥克風傳給 Mac 或 Windows？</span>
+            </h3>
+            <p>
+              <span data-lang="en">Microphone passthrough starts muted by default and never affects Bluetooth headphone quality until you turn it on from the control panel or top bar. On <strong>Windows</strong>, it works automatically with nothing installed. On <strong>Mac</strong>, install the free <a href="#downloads"><span translate="no">Yesman</span> for Mac 1.3.0</a>, click <strong>Install Virtual Microphone</strong> in the menu bar (no Screen Recording permission required), select <strong>Yesman 麦克风</strong> as your Mac input device, and click <strong>Allow &amp; Remember</strong> once on your Mac when unmuting for the first time.</span>
+              <span data-lang="zh-Hans">麦克风透传默认静音关闭，不用麦时不会降低蓝牙耳机音质，需要说话时在控制面板或顶部一键开启。连 <strong>Windows</strong> 免装软件即开即用；连 <strong>Mac</strong> 需安装下方免费的 <a href="#downloads"><span translate="no">Yesman</span> Mac 版 1.3.0</a>，在菜单栏点「安装虚拟麦克风」（无需录屏权限），装好后在 Mac 应用里选「Yesman 麦克风」，首次开麦时在 Mac 上点一次「允许并记住」即可。</span>
+              <span data-lang="zh-Hant">麥克風透傳預設靜音關閉，不用麥時不會降低藍牙耳機音質，需要說話時在控制面板或頂部一鍵開啟。連 <strong>Windows</strong> 免裝軟體即開即用；連 <strong>Mac</strong> 需安裝下方免費的 <a href="#downloads"><span translate="no">Yesman</span> Mac 版 1.3.0</a>，在選單列點「安裝虛擬麥克風」（無需錄影權限），裝好後在 Mac 應用裡選「Yesman 麥克風」，首次開麥時在 Mac 上點一次「允許並記住」即可。</span>
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3>
               <span data-lang="en">Does Picture-in-Picture keep desktop audio playing in the background?</span>
               <span data-lang="zh-Hans">切换其他 App 时画中画和声音会中断吗？</span>
               <span data-lang="zh-Hant">切換其他 App 時子母畫面與聲音會中斷嗎？</span>
             </h3>
             <p>
-              <span data-lang="en">When Picture-in-Picture is switched on in Settings, leaving <span translate="no">Yesman</span> opens a live mini-window and keeps synchronized audio streaming until you return or disconnect.</span>
-              <span data-lang="zh-Hans">开启设置中的「切到别的 App 时画中画」后，离开 <span translate="no">Yesman</span> 会自动弹出悬浮小窗并持续播放电脑声音，回到 App 时自动收起小窗，会话不中断。</span>
-              <span data-lang="zh-Hant">開啟設定中的「切到別的 App 時子母畫面」後，離開 <span translate="no">Yesman</span> 會自動彈出懸浮小窗並持續播放電腦聲音，回到 App 時自動收起小窗，工作階段不中斷。</span>
+              <span data-lang="en">When Picture-in-Picture is active, leaving <span translate="no">Yesman</span> floats a live mini-window with continuous synchronized audio. When Picture-in-Picture is off, <span translate="no">Yesman</span> automatically releases your computer's screen a few seconds after you leave or lock your device so your monitor wakes back up, and reconnects seamlessly when you return.</span>
+              <span data-lang="zh-Hans">开启画中画后，切去其他 App 会自动弹出悬浮小窗并持续播放电脑声音；未开画中画时，离开 App 或锁屏几秒后会自动暂断连接把屏幕还给电脑，切回 <span translate="no">Yesman</span> 时自动无感重连。</span>
+              <span data-lang="zh-Hant">開啟子母畫面後，切去其他 App 會自動彈出懸浮小窗並持續播放電腦聲音；未開子母畫面時，離開 App 或鎖定螢幕幾秒後會自動暫斷連線把螢幕還給電腦，切回 <span translate="no">Yesman</span> 時自動無感重連。</span>
             </p>
           </article>
 
@@ -310,22 +360,22 @@
       <section class="doc-section" id="downloads">
         <h2>
           <span data-lang="en">Downloads</span>
-          <span data-lang="zh-Hans">下载与历史归档</span>
-          <span data-lang="zh-Hant">下載與歷史封存</span>
+          <span data-lang="zh-Hans">软件下载</span>
+          <span data-lang="zh-Hant">軟體下載</span>
         </h2>
 
         <div class="dl-rows">
           <div class="dl-row">
             <div>
               <h3>
-                <span data-lang="en"><span translate="no">Yesman</span> Mobile &amp; Tablet</span>
-                <span data-lang="zh-Hans"><span translate="no">Yesman</span> 手机与平板端</span>
-                <span data-lang="zh-Hant"><span translate="no">Yesman</span> 手機與平板端</span>
+                <span data-lang="en"><span translate="no">Yesman</span> for iPhone &amp; iPad (1.3.0)</span>
+                <span data-lang="zh-Hans"><span translate="no">Yesman</span> 手机与平板端（1.3.0）</span>
+                <span data-lang="zh-Hant"><span translate="no">Yesman</span> 手機與平板端（1.3.0）</span>
               </h3>
               <p>
-                <span data-lang="en">Free on the App Store. Connects directly to built-in Screen Sharing with zero host install.</span>
-                <span data-lang="zh-Hans">免费上架 App Store，原生直连系统屏幕共享，适配手机、平板与折叠屏。</span>
-                <span data-lang="zh-Hant">免費上架 App Store，原生直連系統螢幕共享，適配手機、平板與折疊螢幕。</span>
+                <span data-lang="en">Free on the App Store. Connects directly to built-in macOS Screen Sharing and Windows Remote Desktop with zero host install required for screen viewing.</span>
+                <span data-lang="zh-Hans">免费上架 App Store，直连 Mac 自带屏幕共享与 Windows 自带远程桌面，适配手机、平板与折叠屏。</span>
+                <span data-lang="zh-Hant">免費上架 App Store，直連 Mac 內建螢幕共享與 Windows 內建遠端桌面，適配手機、平板與折疊螢幕。</span>
               </p>
             </div>
             <div class="dl-row-actions">
@@ -340,26 +390,26 @@
           <div class="dl-row" id="legacy">
             <div>
               <h3>
-                <span data-lang="en">Legacy Companion (1.0.x Compatibility)</span>
-                <span data-lang="zh-Hans">旧版 Mac 兼容助手（1.0.x 归档）</span>
-                <span data-lang="zh-Hant">舊版 Mac 相容助手（1.0.x 封存）</span>
+                <span data-lang="en"><span translate="no">Yesman</span> for Mac (1.3.0 · Virtual Microphone &amp; Desktop Client)</span>
+                <span data-lang="zh-Hans"><span translate="no">Yesman</span> Mac 版（1.3.0 · 含虚拟麦克风与电脑控制端）</span>
+                <span data-lang="zh-Hant"><span translate="no">Yesman</span> Mac 版（1.3.0 · 含虛擬麥克風與電腦控制端）</span>
               </h3>
               <p>
-                <span data-lang="en">Not needed for native Screen Sharing (<span translate="no">Yesman</span> 1.1.0+). Kept online only for pre-1.1.0 (1.0.x) versions or legacy pairing mode (macOS 14+, Apple notarized).</span>
-                <span data-lang="zh-Hans">使用系统原生屏幕共享（<span translate="no">Yesman</span> 1.1.0 及以上）时无需安装。仅供 1.1.0 之前的 1.0.x 旧版或兼容模式使用（macOS 14+，Apple 签名公证）。</span>
-                <span data-lang="zh-Hant">使用系統原生螢幕共享（<span translate="no">Yesman</span> 1.1.0 及以上）時無需安裝。僅供 1.1.0 之前的 1.0.x 舊版或相容模式使用（macOS 14+，Apple 簽署公證）。</span>
+                <span data-lang="en">Optional for screen viewing; install on your Mac to enable the built-in virtual microphone (one click in the menu bar, no Screen Recording permission needed) or to control other Macs and Windows PCs (macOS 15+, Universal Apple Silicon &amp; Intel, Apple notarized).</span>
+                <span data-lang="zh-Hans">仅看画面时无需安装。装在 Mac 上可一键启用虚拟麦克风（无需录屏与辅助功能权限），也可从 Mac 控制其他 Mac 或 Windows 电脑（macOS 15+，Apple Silicon 与 Intel 通用，Apple 官方签名公证）。</span>
+                <span data-lang="zh-Hant">僅看畫面時無需安裝。裝在 Mac 上可一鍵啟用虛擬麥克風（無需錄影與輔助使用權限），也可從 Mac 控制其他 Mac 或 Windows 電腦（macOS 15+，Apple Silicon 與 Intel 通用，Apple 官方簽署公證）。</span>
               </p>
             </div>
             <div class="dl-row-actions">
-              <a class="btn btn-secondary" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.0.16.dmg">
-                <span data-lang="en">Download Legacy DMG (1.0.16)</span>
-                <span data-lang="zh-Hans">下载兼容版 DMG (1.0.16)</span>
-                <span data-lang="zh-Hant">下載相容版 DMG (1.0.16)</span>
+              <a class="btn btn-primary" href="https://github.com/caspianchan31/yesman-site/releases/latest/download/Yesman-1.3.0.dmg">
+                <span data-lang="en">Download for Mac (1.3.0)</span>
+                <span data-lang="zh-Hans">下载 Mac 版 DMG (1.3.0)</span>
+                <span data-lang="zh-Hant">下載 Mac 版 DMG (1.3.0)</span>
               </a>
               <a class="dl-sub-link" href="https://github.com/caspianchan31/yesman-site/releases" target="_blank" rel="noopener">
-                <span data-lang="en">View all release archives →</span>
-                <span data-lang="zh-Hans">查看全部历史归档版本 →</span>
-                <span data-lang="zh-Hant">檢視全部歷史封存版本 →</span>
+                <span data-lang="en">View all release archives (incl. 1.0.x) →</span>
+                <span data-lang="zh-Hans">查看全部历史归档版本（含 1.0.x）→</span>
+                <span data-lang="zh-Hant">檢視全部歷史封存版本（含 1.0.x）→</span>
               </a>
             </div>
           </div>
