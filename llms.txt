@@ -1,11 +1,11 @@
 # Yesman
 
-> Yesman (v1.3.0+) is a zero-install native remote desktop client for iPhone, iPad, and Mac that connects directly to built-in macOS Screen Sharing and Windows Remote Desktop over local Wi-Fi or your private network—with zero accounts, zero cloud relays, and zero data collection.
+> Yesman (v1.4.0+) is a zero-install native remote desktop client for iPhone, iPad, and Mac that connects directly to built-in macOS Screen Sharing and Windows Remote Desktop over local Wi-Fi or your private network (including optional built-in Tailscale sign-in)—with zero accounts, zero ads, zero tracking, and zero relay servers operated by us.
 
 ## Core Pages
 - [Yesman Official Overview & Interactive Preview](https://caspianchan31.github.io/yesman-site/): Product overview and interactive workbench featuring Mac & Windows zero-install support, Retina virtual displays, adjustable-opacity translucent full keyboard, live microphone passthrough, up to four simultaneous hosts with iPad side-by-side split view, two-way files & clipboard, foldable laptop mode, and Picture-in-Picture.
 - [30-Second Setup Guide, FAQ & Downloads](https://caspianchan31.github.io/yesman-site/support.html): Setup guides for macOS Screen Sharing, Windows 10/11 Pro/Enterprise Remote Desktop, and the optional Apple-notarized Yesman for Mac 1.3.0 virtual microphone companion (no Screen Recording permission needed).
-- [Privacy Policy](https://caspianchan31.github.io/yesman-site/privacy.html): Zero accounts, zero cloud relays, zero third-party analytics, optional Apple iCloud host list sync, and local Keychain credential storage.
+- [Privacy Policy](https://caspianchan31.github.io/yesman-site/privacy.html): Zero accounts, zero ads, zero tracking, optional opt-out anonymous crash/performance diagnostics, optional Apple iCloud host list sync, and local Keychain credential storage.
 
 ## Downloads & Links
 - [Yesman on the Apple App Store](https://apps.apple.com/app/id6836645485): Official iOS and iPadOS download (free).
